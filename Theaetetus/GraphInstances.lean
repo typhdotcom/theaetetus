@@ -1,6 +1,8 @@
-import Theaetetus.GraphHomology
-import Theaetetus.ThetaGraph
-import Theaetetus.Periods
+module
+
+public import Theaetetus.GraphHomology
+public import Theaetetus.ThetaGraph
+public import Theaetetus.Periods
 
 /-! # Concrete Graph Topology: bases for the cycle and theta graphs
 
@@ -15,6 +17,8 @@ graph-homology layer:
   (`thetaGraph_b1'`).
 * the cast forms `cyclesR_cycleLatticeBasis` /
   `cyclesR_thetaLatticeBasis` feeding the priced (Gram) layer. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

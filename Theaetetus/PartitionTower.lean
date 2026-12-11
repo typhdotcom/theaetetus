@@ -1,6 +1,8 @@
-import Theaetetus.SectorAction
-import Theaetetus.Defect
-import Mathlib.Analysis.Normed.Group.Tannery
+module
+
+public import Theaetetus.SectorAction
+public import Theaetetus.Defect
+public import Mathlib.Analysis.Normed.Group.Tannery
 
 /-! # The partition tower: the abstract saturation interface
 
@@ -27,6 +29,8 @@ instance `thetaTower` (below, with the bridge
 `defect_eq_thetaTower_defect`); graph carriers and arbitrary
 positive-definite lattice actions instantiate in
 `Classification.lean`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,4 +1,6 @@
-import Theaetetus.PartitionTower
+module
+
+public import Theaetetus.PartitionTower
 
 /-! # Spectral peeling: the least energy and its multiplicity
 
@@ -26,6 +28,8 @@ empty the spectrum, `Z_{peel n}(β) → 1` (`tendsto_peel_Z`), and
 the extracted layers sum to the whole excess,
 `Σₙ Nₙ·e^{−β·λₙ} = Z(β) − 1` (`hasSum_peel_layers`) — no
 unenumerated tail survives. -/
+
+@[expose] public section
 
 namespace Theaetetus
 
@@ -565,22 +569,14 @@ theorem tendsto_peel_Z {β : ℝ} (hβ : 1 ≤ β) :
   have hle : (T.peel n).Z β - 1
       ≤ ∑' x : {x : T.Λ // x ∉ F}, Real.exp (-(β * T.E x.1)) := by
     rw [(T.peel n).Z_sub_one hβ]
-    have hinj : Function.Injective
-        (fun k : {k : (T.peel n).Λ // k ≠ (T.peel n).modal} =>
-          (⟨T.peelEmbed n k.1, hnotF k⟩ : {x : T.Λ // x ∉ F})) :=
+    let emb : {k : (T.peel n).Λ // k ≠ (T.peel n).modal} → {x : T.Λ // x ∉ F} :=
+      fun k => ⟨T.peelEmbed n k.1, hnotF k⟩
+    have hinj : Function.Injective emb :=
       fun k k' h =>
         Subtype.ext (T.peelEmbed_injective n (congrArg Subtype.val h))
-    calc (∑' k : {k : (T.peel n).Λ // k ≠ (T.peel n).modal},
-            Real.exp (-(β * (T.peel n).E k.1)))
-        = ∑' k : {k : (T.peel n).Λ // k ≠ (T.peel n).modal},
-            Real.exp (-(β * T.E (T.peelEmbed n k.1))) :=
-          tsum_congr fun k => by rw [T.E_peelEmbed n]
-      _ ≤ ∑' x : {x : T.Λ // x ∉ F}, Real.exp (-(β * T.E x.1)) :=
-          tsum_comp_le_tsum_of_inj
-            (f := fun x : {x : T.Λ // x ∉ F} =>
-              Real.exp (-(β * T.E x.1)))
-            ((T.summable_Z hβ).subtype _)
-            (fun _ => (Real.exp_pos _).le) hinj
+    exact (((T.peel n).summable_Z hβ).subtype _).tsum_le_tsum_of_inj emb hinj
+      (fun _ _ => (Real.exp_pos _).le) (fun k => by rw [T.E_peelEmbed n])
+      ((T.summable_Z hβ).subtype _)
   exact lt_of_le_of_lt hle hF
 
 /-- **The spectral expansion**: the extracted layers sum to the

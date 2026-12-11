@@ -1,6 +1,8 @@
-import Mathlib.NumberTheory.ModularForms.JacobiTheta.OneVariable
-import Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction
-import Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation
+module
+
+public import Mathlib.NumberTheory.ModularForms.JacobiTheta.OneVariable
+public import Mathlib.Analysis.Complex.UpperHalfPlane.MoebiusAction
+public import Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation
 
 /-! # θ: the scalar theta function
 
@@ -18,6 +20,8 @@ Contents:
   `theta_sub_one_eq`, the first-mode lower bound `theta_ge`, and
   the geometric tail upper bound `theta_le` — the large-`s` tools,
   and the engine of the witness. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

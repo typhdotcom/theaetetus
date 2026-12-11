@@ -1,214 +1,216 @@
 -- The scalar layer: the analytic primitive and θ
-import Theaetetus.SectorAction
-import Theaetetus.Theta
+module
+
+public import Theaetetus.SectorAction
+public import Theaetetus.Theta
 
 -- The Gibbs bridge: termwise derivatives of the primitive
-import Theaetetus.Gibbs
+public import Theaetetus.Gibbs
 
 -- The functional equation: the reflection law differentiated
-import Theaetetus.FunctionalEquation
+public import Theaetetus.FunctionalEquation
 
 -- The fluctuation inequality: Fact 1 at large coupling
-import Theaetetus.Fluctuation
+public import Theaetetus.Fluctuation
 
 -- The refined log-convexity: the strict rectangle inequality at rank one
-import Theaetetus.LogConvexity
+public import Theaetetus.LogConvexity
 
 -- The field defect and the annihilation of affine log weights
-import Theaetetus.FieldDefect
+public import Theaetetus.FieldDefect
 
 -- The rank-one defect on the divisibility lattice, and its witness
-import Theaetetus.Defect
-import Theaetetus.Witness
+public import Theaetetus.Defect
+public import Theaetetus.Witness
 
 -- The reflection law: duality as a weight-zero symmetry of the defect
-import Theaetetus.Duality
+public import Theaetetus.Duality
 
 -- The sign at (2, 3), all scales: the birth certificate
-import Theaetetus.Sign
+public import Theaetetus.Sign
 
 -- The sign closed at rank one: strict submodularity at every incomparable pair
-import Theaetetus.Submodular
+public import Theaetetus.Submodular
 
 -- The coarse midpoint inequality: the sign's b → a limit
-import Theaetetus.Midpoint
+public import Theaetetus.Midpoint
 
 -- The sign for diagonal forms, every rank: orthogonal sums add defects
-import Theaetetus.Diagonal
+public import Theaetetus.Diagonal
 
 -- The strict rectangle inequality for diagonal forms: curvature is inherited
-import Theaetetus.DiagonalCurvature
+public import Theaetetus.DiagonalCurvature
 
 -- The defect as conditional association of divisibility events
-import Theaetetus.Factorization
+public import Theaetetus.Factorization
 
 -- The prime pairing, its bounds, and saturation at the base
-import Theaetetus.Pairing
+public import Theaetetus.Pairing
 
 -- The kernel interface: quadratic forms on finite prime sets
-import Theaetetus.Kernel
+public import Theaetetus.Kernel
 
 -- The deep-scale limit: the normalized pairing asymptotic
-import Theaetetus.LargeScale
+public import Theaetetus.LargeScale
 
 -- The large-scale chamber: saturation flattens the kernel
-import Theaetetus.Flattening
+public import Theaetetus.Flattening
 
 -- The small-scale chamber: no three primes stay CND
-import Theaetetus.SmallScale
+public import Theaetetus.SmallScale
 
 -- The star obstruction: no uniform deficit-PSD threshold
-import Theaetetus.StarObstruction
+public import Theaetetus.StarObstruction
 
 -- Residue complexity as a polymatroid-like rank function
-import Theaetetus.RankFunction
+public import Theaetetus.RankFunction
 
 -- The graph substrate, the theta instance, and the ℤ-homology spine
-import Theaetetus.IncidenceGraph
-import Theaetetus.ThetaGraph
-import Theaetetus.GraphHomology
+public import Theaetetus.IncidenceGraph
+public import Theaetetus.ThetaGraph
+public import Theaetetus.GraphHomology
 
 -- The matrix quadratic layer and the Gaussian periodization bound
-import Theaetetus.QuadraticAction
-import Theaetetus.Periodization
+public import Theaetetus.QuadraticAction
+public import Theaetetus.Periodization
 
 -- Certified coercivity: the least Gram eigenvalue and the dominance certificate
-import Theaetetus.Certification
+public import Theaetetus.Certification
 
 -- Certified Boltzmann tails: the box truncation error, dominated
-import Theaetetus.Tails
+public import Theaetetus.Tails
 
 -- Certified shell counts: energy sublevels confined to boxes
-import Theaetetus.Shells
+public import Theaetetus.Shells
 
 -- Higher-rank defect duality: reflection through the dual Gram
-import Theaetetus.GramDuality
+public import Theaetetus.GramDuality
 
 -- The shifted Gaussian mass and its lattice decompositions
-import Theaetetus.ShiftedMass
+public import Theaetetus.ShiftedMass
 
 -- Fiber products and Boltzmann coarse-graining
-import Theaetetus.Pullback
-import Theaetetus.CoarseGrain
+public import Theaetetus.Pullback
+public import Theaetetus.CoarseGrain
 
 -- The priced carrier: Gram data, lattice actions, periods, the class action
-import Theaetetus.GramData
-import Theaetetus.LatticeAction
-import Theaetetus.Periods
-import Theaetetus.Carrier
+public import Theaetetus.GramData
+public import Theaetetus.LatticeAction
+public import Theaetetus.Periods
+public import Theaetetus.Carrier
 
 -- Concrete carriers: the cycle and theta lattice bases
-import Theaetetus.GraphInstances
+public import Theaetetus.GraphInstances
 
 -- The residue tower: reductions, residue actions, tower maps
-import Theaetetus.Tower
+public import Theaetetus.Tower
 
 -- The defect on the tower: the cross-ratio law, CRT, the C₃ bridge
-import Theaetetus.CrossRatio
+public import Theaetetus.CrossRatio
 
 -- The abstract partition tower: the interface behind the classification
-import Theaetetus.PartitionTower
+public import Theaetetus.PartitionTower
 
 -- Spectral peeling: the least energy and its multiplicity from the samples
-import Theaetetus.Peeling
+public import Theaetetus.Peeling
 
 -- The zero-defect classification: lattices, carriers, and C₃'s kernel
-import Theaetetus.Classification
+public import Theaetetus.Classification
 
 -- Intrinsic defect duality: the lattice and its dual
-import Theaetetus.LatticeDuality
+public import Theaetetus.LatticeDuality
 
 -- Higher-rank curvature: the mean-energy and curvature reflections
-import Theaetetus.GramCurvature
+public import Theaetetus.GramCurvature
 
 -- Positive correlation and the sign of the defect
-import Theaetetus.Correlation
+public import Theaetetus.Correlation
 
 -- The equality cases of the correlation inequalities
-import Theaetetus.CorrelationEquality
+public import Theaetetus.CorrelationEquality
 
 -- The Fourier form of the two-grid reflection criterion
-import Theaetetus.ReflectionFourier
+public import Theaetetus.ReflectionFourier
 
 -- The strict maximum of the shifted Gaussian mass, and its reach on
 -- the two-grid criterion
-import Theaetetus.MassMaximum
+public import Theaetetus.MassMaximum
 
 -- Separation of the parity feature vectors: conditional coprime
 -- rigidity, and its failure on decomposable forms
-import Theaetetus.ParitySeparation
+public import Theaetetus.ParitySeparation
 
 -- The real Gaussian core: separation reduced to the even part of the
 -- logarithmic mass
-import Theaetetus.EvenPartSeparation
+public import Theaetetus.EvenPartSeparation
 
 -- The torus Fourier coefficients of the logarithmic mass, and the
 -- finite frequency certificate
-import Theaetetus.LogMassFourier
+public import Theaetetus.LogMassFourier
 
 -- The cluster normalization of the logarithmic mass, and its
 -- truncation estimate in the sparse-dual regime
-import Theaetetus.ClusterExpansion
+public import Theaetetus.ClusterExpansion
 
 -- The cluster expansion read on Fourier coefficients: convolution
 -- powers and the finite cluster approximation
-import Theaetetus.ClusterCoefficient
+public import Theaetetus.ClusterCoefficient
 
 -- The resolution metric: the join kernel of the normalized field
-import Theaetetus.ResolutionMetric
+public import Theaetetus.ResolutionMetric
 
 -- The pairing as a sampled defect matrix: the chambers in Descent's
 -- definiteness vocabulary, and the base point that forbids CND
-import Theaetetus.DefinitenessBridge
+public import Theaetetus.DefinitenessBridge
 
 -- The scale asymptotics of a Gram Boltzmann sum
-import Theaetetus.GramAsymptotics
+public import Theaetetus.GramAsymptotics
 
 -- The Gaussian mass ratio at a finite-index inclusion
-import Theaetetus.FiniteIndex
+public import Theaetetus.FiniteIndex
 
 -- The pairwise boundary of the sublattice field
-import Theaetetus.SublatticeAsymptotics
+public import Theaetetus.SublatticeAsymptotics
 
 -- The orthogonal sum: partition functions multiply, defects add
-import Theaetetus.OrthogonalSum
+public import Theaetetus.OrthogonalSum
 
 -- The arithmetic realization of the abstract defect calculus, and
 -- the coprime telescope of its corrected orders
-import Theaetetus.HigherInteraction
+public import Theaetetus.HigherInteraction
 
 -- The Gaussian diamond: irreducible order-three interaction on the
 -- non-distributive carrier of sublattices of ℤ²
-import Theaetetus.SublatticeDiamond
+public import Theaetetus.SublatticeDiamond
 
 -- Scalar bounds and the rank-two witness on the theta graph
-import Theaetetus.ThetaBounds
-import Theaetetus.RankTwo
+public import Theaetetus.ThetaBounds
+public import Theaetetus.RankTwo
 
 -- Coset duality: the shifted and classwise defects reflect onto the
 -- character-twisted dual Boltzmann sums
-import Theaetetus.CosetDuality
+public import Theaetetus.CosetDuality
 
 -- The classwise defect has no sign: the odd class of ℤ/2ℤ
-import Theaetetus.CosetSign
+public import Theaetetus.CosetSign
 
 -- Coset separation: the mod-2 residue datum separates a theta-equivalent
 -- quaternary pair, and class pairs are an isometry invariant
-import Theaetetus.CosetSeparation
+public import Theaetetus.CosetSeparation
 
 -- Class pairs are degree-two Siegel data
-import Theaetetus.SiegelDegree
+public import Theaetetus.SiegelDegree
 
 -- Frames: energy-four classes of even lattices, and the separation of
 -- E8 ⊕ E8 from D16⁺
-import Theaetetus.FrameSeparation
+public import Theaetetus.FrameSeparation
 
 -- Class tuples are Siegel data in every degree; degree 17 separates
 -- E8 ⊕ E8 from D16⁺
-import Theaetetus.SiegelTuples
+public import Theaetetus.SiegelTuples
 
 -- Even quadruples are degree-four Siegel data
-import Theaetetus.EvenSums
+public import Theaetetus.EvenSums
 
 -- The manifest: public statements restated as compiler-checked examples
-import Theaetetus.Status
+public import Theaetetus.Status

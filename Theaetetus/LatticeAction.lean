@@ -1,9 +1,11 @@
-import Theaetetus.QuadraticAction
-import Theaetetus.Periodization
-import Mathlib.RingTheory.TensorProduct.Basic
-import Mathlib.LinearAlgebra.TensorProduct.Basis
-import Mathlib.LinearAlgebra.Dimension.Free
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+module
+
+public import Theaetetus.QuadraticAction
+public import Theaetetus.Periodization
+public import Mathlib.RingTheory.TensorProduct.Basic
+public import Mathlib.LinearAlgebra.TensorProduct.Basis
+public import Mathlib.LinearAlgebra.Dimension.Free
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # The Quadratic-Lattice Action: real positivity on the bundle
 
@@ -27,6 +29,8 @@ is **derived**:
   positive-definite Gram chart certifies the real extension, which is
   how `classQuadAction` (`Theaetetus/Carrier.lean`) supplies the
   field. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

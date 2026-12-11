@@ -1,4 +1,6 @@
-import Theaetetus.SiegelTuples
+module
+
+public import Theaetetus.SiegelTuples
 
 /-! # Even quadruples are degree-four Siegel data
 
@@ -16,6 +18,8 @@ and every condition is a condition on the Gram matrix of
 (`gramFiberEquiv`), equal degree-four representation numbers give
 equivalent even quadruples (`evenQuadsEquivOfSiegel`); no positivity
 is needed. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

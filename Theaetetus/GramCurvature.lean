@@ -1,5 +1,7 @@
-import Theaetetus.LatticeDuality
-import Mathlib.Analysis.Calculus.SmoothSeries
+module
+
+public import Theaetetus.LatticeDuality
+public import Mathlib.Analysis.Calculus.SmoothSeries
 
 /-! # Higher-rank thermodynamic curvature and its duality
 
@@ -35,6 +37,8 @@ dual therefore gives it at every positive coupling
 (`gramCurvature_pos_of_ge_pi`); intrinsically, for a lattice action
 and its dual lattice (`QuadLatticeAction.logCurvature_dual`,
 `QuadLatticeAction.logCurvature_pos_of_ge_pi`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

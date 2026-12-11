@@ -1,5 +1,7 @@
-import Theaetetus.CorrelationEquality
-import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
+module
+
+public import Theaetetus.CorrelationEquality
+public import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 
 /-! # The Fourier form of the two-grid criterion
 
@@ -105,6 +107,8 @@ closes a loop: it rediscovers duality rather than supplying a new
 strictness mechanism. Positivity of the alias sums equates them
 across the involution and stops there; a proof of the rigidity
 statement must break the symmetry this transform preserves. -/
+
+@[expose] public section
 
 namespace Theaetetus
 
@@ -546,9 +550,9 @@ theorem crtInvolution_sq {a b : ℕ} {U : ℤ} (h1 : (2 * (b : ℤ)) ∣ U - 1)
   obtain ⟨v, hv⟩ := h2
   exact ⟨w * v, by linear_combination (U + 1) * hw + (2 * (b : ℤ) * w) * hv⟩
 
-private theorem dvd_two_b {a b : ℕ} : 2 * b ∣ 2 * b * a := Dvd.intro a rfl
+theorem dvd_two_b {a b : ℕ} : 2 * b ∣ 2 * b * a := Dvd.intro a rfl
 
-private theorem dvd_a {a b : ℕ} : a ∣ 2 * b * a := Dvd.intro_left (2 * b) rfl
+theorem dvd_a {a b : ℕ} : a ∣ 2 * b * a := Dvd.intro_left (2 * b) rfl
 
 theorem jointIndex_cast_a {a b : ℕ} [NeZero a] (k : ZMod (2 * b))
     (c : ZMod a) :

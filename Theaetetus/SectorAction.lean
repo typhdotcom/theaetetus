@@ -1,9 +1,11 @@
-import Mathlib.Analysis.Normed.Ring.InfiniteSum
-import Mathlib.Topology.Algebra.InfiniteSum.Real
-import Mathlib.Topology.Algebra.InfiniteSum.Ring
-import Mathlib.Topology.Algebra.InfiniteSum.Order
-import Mathlib.Topology.Algebra.InfiniteSum.Constructions
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import Mathlib.Analysis.Normed.Ring.InfiniteSum
+public import Mathlib.Topology.Algebra.InfiniteSum.Real
+public import Mathlib.Topology.Algebra.InfiniteSum.Ring
+public import Mathlib.Topology.Algebra.InfiniteSum.Order
+public import Mathlib.Topology.Algebra.InfiniteSum.Constructions
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-! # Sector Action: the analytic primitive
 
@@ -18,6 +20,8 @@ functional `cgf`.
 Kept minimal: the primitive and its foundational positivity
 lemmas; combinators and fluctuation theory can join when a theorem
 needs them. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

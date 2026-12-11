@@ -1,5 +1,7 @@
-import Theaetetus.Periodization
-import Theaetetus.Defect
+module
+
+public import Theaetetus.Periodization
+public import Theaetetus.Defect
 
 /-! # Higher-rank defect duality: the Gram chart
 
@@ -24,6 +26,8 @@ the determinant weight by sign count zero, the scale weight by
 `gcd·lcm = q·q′` — and the symmetry survives at every rank with the
 dual Gram appearing. For coprime resolutions the carrier pair is
 fixed and only the coupling reflects (`gramDefect_dual_coprime`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 
@@ -69,7 +73,7 @@ theorem gramTheta_one_eq_theta (α : ℝ) :
   have h : ∑ i, ∑ j, (!![1] : Matrix (Fin 1) (Fin 1) ℝ) i j
       * (k i : ℝ) * (k j : ℝ) = ((k default : ℤ) : ℝ) ^ 2 := by
     simp [Matrix.cons_val_fin_one]
-    try ring
+    ring
   rw [h]
   rfl
 
@@ -110,8 +114,8 @@ theorem gramTheta_dual (hM : M.PosDef) {α : ℝ} (hα : 0 < α) :
     intro m
     unfold gaussFourierCoeff
     rw [Matrix.det_smul, Fintype.card_fin, hMinv]
-    congr 1
-    congr 1
+    refine congrArg (fun t =>
+      ((α / Real.pi) ^ d * M.det)⁻¹ ^ ((1 : ℝ) / 2) * Real.exp t) ?_
     rw [neg_mul, neg_mul, neg_inj, Finset.mul_sum, Finset.mul_sum]
     refine Finset.sum_congr rfl fun i _ => ?_
     rw [Finset.mul_sum, Finset.mul_sum]

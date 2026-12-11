@@ -1,5 +1,7 @@
-import Theaetetus.LogMassFourier
-import Theaetetus.GramAsymptotics
+module
+
+public import Theaetetus.LogMassFourier
+public import Theaetetus.GramAsymptotics
 
 /-! # The cluster normalization of the logarithmic mass
 
@@ -36,6 +38,8 @@ coefficients needs the Fourier coefficient of a product — a
 convolution theorem on the torus — together with the interchange of
 the coefficient functional with this series. Neither is proved here,
 and no nonvanishing statement is claimed. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

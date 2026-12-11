@@ -1,9 +1,13 @@
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import Mathlib.Logic.Equiv.Basic
 
 /-! # The Pullback Substrate
 
 Fibers, fiber products, the pullback with its base map, and the
 sigma-fiber factorization that decomposes it. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

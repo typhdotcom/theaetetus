@@ -1,6 +1,9 @@
-import Theaetetus.QuadraticAction
-import Mathlib.Analysis.Fourier.AddCircleMulti
-import Mathlib.Analysis.Matrix.PosDef
+module
+
+public import Theaetetus.QuadraticAction
+public import Mathlib.Analysis.Fourier.AddCircleMulti
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.MeasureTheory.Integral.Pi
 
 /-! # Multivariate Poisson Summation for the Gaussian Family
 
@@ -34,6 +37,8 @@ theorem `summable_exp_neg_quadForm` live in
 `Theaetetus/QuadraticAction.lean`: summability is derived where the
 structure is defined, and the structure carries no summability field.)
 -/
+
+@[expose] public section
 
 namespace Theaetetus
 
@@ -386,7 +391,7 @@ theorem measurePreserving_torusMk :
   rwa [hrestr] at h
 
 /-- The full character-times-Gaussian integrand on `ℝ^d`. -/
-private noncomputable def charGauss (M : Matrix (Fin d) (Fin d) ℝ) (m : Fin d → ℤ)
+noncomputable def charGauss (M : Matrix (Fin d) (Fin d) ℝ) (m : Fin d → ℤ)
     (x : Fin d → ℝ) : ℂ :=
   mFourier (-m) (torusMk x) • (gaussian M x : ℂ)
 

@@ -1,10 +1,12 @@
-import Theaetetus.LogConvexity
-import Theaetetus.LargeScale
-import Descent.Core.Field
-import Descent.Core.Defect
-import Descent.Core.Higher
-import Descent.Models.Diamond
-import Mathlib.GroupTheory.Index
+module
+
+public import Theaetetus.LogConvexity
+public import Theaetetus.LargeScale
+public import Descent.Core.Field
+public import Descent.Core.Defect
+public import Descent.Core.Higher
+public import Descent.Models.Diamond
+public import Mathlib.GroupTheory.Index
 
 /-! # The Gaussian diamond
 
@@ -90,6 +92,8 @@ the pulled-back Gaussian field fails the realizable sign — a strictly
 negative pairwise defect (`not_realizable_diamondHom`) — while its
 negation passes the sign and is excluded by the constancy of finite
 Gibbs fields alone (`not_realizable_neg_diamondHom`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

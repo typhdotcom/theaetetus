@@ -1,7 +1,9 @@
-import Theaetetus.SectorAction
-import Theaetetus.Theta
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import Mathlib.LinearAlgebra.Matrix.Symmetric
+module
+
+public import Theaetetus.SectorAction
+public import Theaetetus.Theta
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.LinearAlgebra.Matrix.Symmetric
 
 /-! # Quadratic Action: the matrix layer
 
@@ -16,6 +18,8 @@ The rank-1 case `ofScalar α hα` builds `QuadraticAction 1` with `Q = !![α]`;
 its partition function equals `theta α = ∑' k : ℤ, exp(-α k²)`
 (`ofScalar_partFn_eq`). The scalar layer — `theta`, its summability,
 and the duality — lives in `Theaetetus/Theta.lean`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

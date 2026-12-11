@@ -1,4 +1,6 @@
-import Theaetetus.ClusterExpansion
+module
+
+public import Theaetetus.ClusterExpansion
 
 /-! # Coefficients of the cluster expansion
 
@@ -41,6 +43,8 @@ At second order this reads
 (`norm_logMassCoeff_sub_second_order_le`), the sum running over
 nonzero modes only. Nothing here claims that any coefficient is
 nonzero. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

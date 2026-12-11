@@ -1,4 +1,6 @@
-import Theaetetus.FrameSeparation
+module
+
+public import Theaetetus.FrameSeparation
 
 /-! # Class tuples are Siegel data, in every degree
 
@@ -25,6 +27,8 @@ sectors in one class and `E8 ⊕ E8` cannot
 (`e8sq_classTuples_isEmpty`, `d16plus_classTuples_nonempty`), so the
 two theta-equivalent lattices have different representation numbers
 in degree 17 (`e8sq_d16plus_siegel_ne`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,5 +1,7 @@
-import Theaetetus.GramDuality
-import Theaetetus.Classification
+module
+
+public import Theaetetus.GramDuality
+public import Theaetetus.Classification
 
 /-! # Intrinsic defect duality: the lattice and its dual
 
@@ -23,6 +25,8 @@ action reflects to the defect of its dual lattice at the reflected
 coupling and reduced resolutions
 (`QuadLatticeAction.defect_dual`) — `L` and `L*`, not a chart and
 its inverse. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

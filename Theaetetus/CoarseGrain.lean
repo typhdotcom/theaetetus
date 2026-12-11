@@ -1,7 +1,9 @@
-import Theaetetus.SectorAction
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Theaetetus.SectorAction
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-! # Coarse-graining: fiber Boltzmann sums
 
@@ -9,6 +11,8 @@ Coarse-graining a sector action along a projection of its sector
 type: each coarse sector is priced by the Boltzmann sum of its fiber,
 and the partition function and complexity factorize through the
 coarse-graining. Plus the counting lemma for constant-fiber maps. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

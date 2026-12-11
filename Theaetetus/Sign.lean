@@ -1,7 +1,9 @@
-import Theaetetus.Defect
-import Theaetetus.Duality
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.Analysis.Real.Pi.Bounds
+module
+
+public import Theaetetus.Defect
+public import Theaetetus.Duality
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Analysis.Real.Pi.Bounds
 
 /-! # The sign at (2, 3): the birth certificate
 
@@ -30,6 +32,8 @@ The proof:
   side has.
 * The regimes overlap because `π > 3`:
   `s < 1/2 → π²/(36s) > π²/18 > 1/2`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

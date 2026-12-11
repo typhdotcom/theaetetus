@@ -1,6 +1,8 @@
-import Theaetetus.Fluctuation
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+module
+
+public import Theaetetus.Fluctuation
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 /-! # The refined log-convexity at rank one
 
@@ -21,6 +23,8 @@ difference `s ↦ log θ(a²s) − log θ(s)` is strictly increasing for
 inequality `θ(a²t)² < θ(t)·θ(a⁴t)` (`theta_sq_lt`) — the refined
 log-convexity of the theta function, every scale, every ratio
 above one. The rank-one curvature question is closed. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

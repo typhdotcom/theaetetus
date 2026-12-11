@@ -1,5 +1,7 @@
-import Theaetetus.Theta
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import Theaetetus.Theta
+public import Mathlib.Analysis.Complex.ExponentialBounds
 
 /-! # Bounds for θ: numeric exponentials and structural estimates
 
@@ -8,6 +10,8 @@ ninth-decimal bounds on `e` (the inversion/power trick of the
 witness), antitonicity of `θ` in the coupling, a two-mode upper
 bound sharper than the one-mode `theta_le`, and summability of
 center-shifted Gaussian sums over `ℤ`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

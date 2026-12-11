@@ -1,8 +1,10 @@
-import Theaetetus.IncidenceGraph
-import Mathlib.LinearAlgebra.FreeModule.PID
-import Mathlib.LinearAlgebra.Matrix.DotProduct
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.LinearAlgebra.Dual.Basis
+module
+
+public import Theaetetus.IncidenceGraph
+public import Mathlib.LinearAlgebra.FreeModule.PID
+public import Mathlib.LinearAlgebra.Matrix.DotProduct
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.LinearAlgebra.Dual.Basis
 
 /-! # Graph Homology: the pure topology layer
 
@@ -40,6 +42,8 @@ spanned by the basis after clearing denominators, rank–nullity over
 it. No Gram object, no cycle-cycle pairing operator, no self-duality
 — what remains of the metric is period evaluation and the discrete
 Stokes identity. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

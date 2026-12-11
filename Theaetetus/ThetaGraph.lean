@@ -1,4 +1,6 @@
-import Theaetetus.IncidenceGraph
+module
+
+public import Theaetetus.IncidenceGraph
 
 /-! # The Theta Graph: incidence data (topology layer)
 
@@ -15,6 +17,8 @@ is assembled from these facts in `GraphInstances.lean` via
 Everything priced lives downstream: the chain Gram `!![4, 2; 2, 4]`,
 its positive-definiteness and inverse, and the hexagonal energy are
 **harmonic** content and live in `RankTwo.lean`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

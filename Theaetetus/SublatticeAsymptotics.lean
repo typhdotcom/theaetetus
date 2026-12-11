@@ -1,6 +1,8 @@
-import Theaetetus.FiniteIndex
-import Descent.Core.Defect
-import Descent.Core.Higher
+module
+
+public import Theaetetus.FiniteIndex
+public import Descent.Core.Defect
+public import Descent.Core.Higher
 
 /-! # The pairwise boundary of the sublattice field
 
@@ -37,6 +39,8 @@ Finite index is the only hypothesis the public statements carry;
 every meet and join the recurrence uses inherits it, and the charts
 are internal (`subBasis`). The chart-level theorems remain as
 implementation API. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

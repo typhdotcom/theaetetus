@@ -1,5 +1,7 @@
-import Theaetetus.GramDuality
-import Mathlib.Data.ZMod.Basic
+module
+
+public import Theaetetus.GramDuality
+public import Mathlib.Data.ZMod.Basic
 
 /-! # The shifted Gaussian mass and its lattice decompositions
 
@@ -20,6 +22,8 @@ module builds the object and its two decompositions:
 
 Both decompositions rest on explicit integer bijections
 (`zmodProdEquiv`, `parityPairEquiv`) taken coordinatewise. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

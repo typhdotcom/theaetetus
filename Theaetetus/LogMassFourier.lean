@@ -1,4 +1,6 @@
-import Theaetetus.EvenPartSeparation
+module
+
+public import Theaetetus.EvenPartSeparation
 
 /-! # The torus Fourier coefficients of the logarithmic mass
 
@@ -40,6 +42,8 @@ terms admits no finite certificate
 (`not_finiteCertificate_of_split`).
 
 Nonvanishing itself is not proved, assumed, or estimated here. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

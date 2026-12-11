@@ -1,6 +1,8 @@
-import Theaetetus.FunctionalEquation
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.Analysis.Real.Pi.Bounds
+module
+
+public import Theaetetus.FunctionalEquation
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Analysis.Real.Pi.Bounds
 
 /-! # The fluctuation inequality: Fact 1 at large coupling
 
@@ -19,6 +21,8 @@ actual log-derivative numerator `0 < α(θ″θ − θ′²) + θ′θ`
 (`theta_logDeriv_numer_pos_large`) via `θ ≥ 1` and `θ″ > 0`. The
 functional equation (`theta_logDeriv_dual`) transports this
 half-line back through `α ↦ π²/α` in the next round. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,6 +1,8 @@
-import Theaetetus.GramAsymptotics
-import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
-import Mathlib.LinearAlgebra.FreeModule.Int
+module
+
+public import Theaetetus.GramAsymptotics
+public import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
+public import Mathlib.LinearAlgebra.FreeModule.Int
 
 /-! # The finite-index mass ratio
 
@@ -38,6 +40,8 @@ The direction is the one the Gaussian diamond exhibits: there the
 doubled lattice sits inside the checkerboard with relative index
 two, and the same limit is proved by duality
 (`tendsto_defect3_diamond_index`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

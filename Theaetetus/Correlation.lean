@@ -1,5 +1,7 @@
-import Theaetetus.ShiftedMass
-import Theaetetus.LatticeDuality
+module
+
+public import Theaetetus.ShiftedMass
+public import Theaetetus.LatticeDuality
 
 /-! # Positive correlation and the sign of the defect
 
@@ -28,6 +30,8 @@ Cauchy–Schwarz geometry; an equality analysis must track
 collinearity of the feature vectors, the AM–GM equality, and the
 saturation of every residue-class inequality in the chain. The
 first two are characterized in `Theaetetus.CorrelationEquality`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,44 +1,46 @@
-import Theaetetus.Duality
-import Theaetetus.CosetSeparation
-import Theaetetus.CosetDuality
-import Theaetetus.CosetSign
-import Theaetetus.SiegelDegree
-import Theaetetus.FrameSeparation
-import Theaetetus.SiegelTuples
-import Theaetetus.EvenSums
-import Theaetetus.Midpoint
-import Theaetetus.Factorization
-import Theaetetus.RankFunction
-import Theaetetus.Classification
-import Theaetetus.Peeling
-import Theaetetus.LargeScale
-import Theaetetus.SmallScale
-import Theaetetus.StarObstruction
-import Theaetetus.DiagonalCurvature
-import Theaetetus.Certification
-import Theaetetus.Tails
-import Theaetetus.Shells
-import Theaetetus.GramDuality
-import Theaetetus.LatticeDuality
-import Theaetetus.GramCurvature
-import Theaetetus.Correlation
-import Theaetetus.CorrelationEquality
-import Theaetetus.ReflectionFourier
-import Theaetetus.MassMaximum
-import Theaetetus.ParitySeparation
-import Theaetetus.EvenPartSeparation
-import Theaetetus.LogMassFourier
-import Theaetetus.ClusterExpansion
-import Theaetetus.ClusterCoefficient
-import Theaetetus.ResolutionMetric
-import Theaetetus.DefinitenessBridge
-import Theaetetus.GramAsymptotics
-import Theaetetus.FiniteIndex
-import Theaetetus.SublatticeAsymptotics
-import Theaetetus.OrthogonalSum
-import Theaetetus.HigherInteraction
-import Theaetetus.SublatticeDiamond
-import Theaetetus.RankTwo
+module
+
+public import Theaetetus.Duality
+public import Theaetetus.CosetSeparation
+public import Theaetetus.CosetDuality
+public import Theaetetus.CosetSign
+public import Theaetetus.SiegelDegree
+public import Theaetetus.FrameSeparation
+public import Theaetetus.SiegelTuples
+public import Theaetetus.EvenSums
+public import Theaetetus.Midpoint
+public import Theaetetus.Factorization
+public import Theaetetus.RankFunction
+public import Theaetetus.Classification
+public import Theaetetus.Peeling
+public import Theaetetus.LargeScale
+public import Theaetetus.SmallScale
+public import Theaetetus.StarObstruction
+public import Theaetetus.DiagonalCurvature
+public import Theaetetus.Certification
+public import Theaetetus.Tails
+public import Theaetetus.Shells
+public import Theaetetus.GramDuality
+public import Theaetetus.LatticeDuality
+public import Theaetetus.GramCurvature
+public import Theaetetus.Correlation
+public import Theaetetus.CorrelationEquality
+public import Theaetetus.ReflectionFourier
+public import Theaetetus.MassMaximum
+public import Theaetetus.ParitySeparation
+public import Theaetetus.EvenPartSeparation
+public import Theaetetus.LogMassFourier
+public import Theaetetus.ClusterExpansion
+public import Theaetetus.ClusterCoefficient
+public import Theaetetus.ResolutionMetric
+public import Theaetetus.DefinitenessBridge
+public import Theaetetus.GramAsymptotics
+public import Theaetetus.FiniteIndex
+public import Theaetetus.SublatticeAsymptotics
+public import Theaetetus.OrthogonalSum
+public import Theaetetus.HigherInteraction
+public import Theaetetus.SublatticeDiamond
+public import Theaetetus.RankTwo
 
 /-! # The manifest
 
@@ -67,6 +69,8 @@ the logarithmic mass, its cluster normalization, and that expansion
 read on coefficients; the resolution metric; the scale
 asymptotics of a Gram Boltzmann sum, the finite-index mass ratio,
 and the pairwise boundary of the sublattice field. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

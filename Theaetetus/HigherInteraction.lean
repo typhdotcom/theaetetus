@@ -1,11 +1,13 @@
-import Theaetetus.Submodular
-import Theaetetus.Correlation
-import Descent.Core.Field
-import Descent.Core.Defect
-import Descent.Core.Cube
-import Descent.Core.Higher
-import Descent.Core.Hierarchy
-import Descent.Models.Arithmetic
+module
+
+public import Theaetetus.Submodular
+public import Theaetetus.Correlation
+public import Descent.Core.Field
+public import Descent.Core.Defect
+public import Descent.Core.Cube
+public import Descent.Core.Higher
+public import Descent.Core.Hierarchy
+public import Descent.Models.Arithmetic
 
 /-! # The arithmetic realization of the abstract defect
 
@@ -61,6 +63,8 @@ nontrivial coprime triple `2, 3, 5` it is strictly negative at
 every positive scale (`defect3_theta_235_neg`), an instance of the
 family sign law, which needs each resolution to be nontrivial.
 Neither statement makes any pairwise defect vanish. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

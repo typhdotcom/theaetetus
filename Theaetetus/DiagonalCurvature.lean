@@ -1,5 +1,7 @@
-import Theaetetus.Diagonal
-import Theaetetus.LogConvexity
+module
+
+public import Theaetetus.Diagonal
+public import Theaetetus.LogConvexity
 
 /-! # The strict rectangle inequality for diagonal forms
 
@@ -21,6 +23,8 @@ non-orthogonal Gram matrices. The stronger reduction — any
 counterexample descends through every orthogonal decomposition —
 is `QuadLatticeAction.rect_strict_descend`; the diagonal case is
 what is closed here. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

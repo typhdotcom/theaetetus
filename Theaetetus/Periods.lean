@@ -1,6 +1,8 @@
-import Theaetetus.GramData
-import Theaetetus.GraphHomology
-import Theaetetus.Periodization
+module
+
+public import Theaetetus.GramData
+public import Theaetetus.GraphHomology
+public import Theaetetus.Periodization
 
 /-! # Period-Model Harmonic Data: the General Finite-Graph API
 
@@ -13,6 +15,8 @@ identity as a theorem, not an assertion.
 
 The cycle graph `C_n` enters through the single all-ones basis cycle
 (`cycleAllOnes`) with chain Gram `[[n]]` (`gramOf_cycleAllOnes`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

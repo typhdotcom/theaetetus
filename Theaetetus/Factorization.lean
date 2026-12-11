@@ -1,4 +1,6 @@
-import Theaetetus.Submodular
+module
+
+public import Theaetetus.Submodular
 
 /-! # The factorization reading: the defect as conditional association
 
@@ -22,6 +24,8 @@ events are strictly positively associated
 divisibility events are strictly positively correlated
 (`resProb_mul_lt_of_coprime`); and the association vanishes exactly
 on chains (`resProb_mul_eq_iff`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,6 +1,8 @@
-import Theaetetus.CrossRatio
-import Theaetetus.Submodular
-import Theaetetus.PartitionTower
+module
+
+public import Theaetetus.CrossRatio
+public import Theaetetus.Submodular
+public import Theaetetus.PartitionTower
 
 /-! # The classification: Euler-factorizable towers
 
@@ -24,6 +26,8 @@ program formalizes, by instantiating the abstract classification of
 * on **`C₃`** the per-pair kernel is computed exactly through the
   carrier bridge and the rank-one sign: the kernel is the chain
   relation (`cycle3_towerDefect_eq_zero_iff`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,4 +1,6 @@
-import Theaetetus.ReflectionFourier
+module
+
+public import Theaetetus.ReflectionFourier
 
 /-! # Coset duality: the shifted defect reflects onto the twisted one
 
@@ -24,6 +26,8 @@ the classwise defect reflects onto the defect of the
 `(−1)^⟨m,c⟩`-twisted dual sum at the scale `π²/(4·lcm²·s)`
 (`cosetDefect_dual`): class by class, with no mixing between
 classes. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

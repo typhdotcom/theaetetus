@@ -1,5 +1,7 @@
-import Theaetetus.CrossRatio
-import Theaetetus.ThetaBounds
+module
+
+public import Theaetetus.CrossRatio
+public import Theaetetus.ThetaBounds
 
 /-! # Rank two: the defect on the theta graph
 
@@ -26,6 +28,8 @@ The estimates:
 * The comparison closes by the scalar estimate kit and rational
   arithmetic — the same three exponential constants as the
   rank-one witness, plus decimal bounds on `e⁻¹`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 
@@ -161,7 +165,7 @@ theorem thetaGraph_classScaledPartFn (s : ℝ) :
       show (((piFinTwoEquiv (fun _ => ℤ)).symm p) 0) = p.1 from rfl,
       show (((piFinTwoEquiv (fun _ => ℤ)).symm p) 1) = p.2 from rfl]
     norm_num
-    all_goals ring
+    ring
   show (∑' κ : (Fin 6 → ℤ) ⧸ LinearMap.range (thetaGraph.gradLin ℤ),
     Real.exp (-(s * thetaGraph.harmonicEnergy κ))) = _
   rw [← Equiv.tsum_eq
@@ -236,9 +240,10 @@ theorem hexTheta_le {s : ℝ} (hs : 0 < s) :
     _ = theta (s / 3) * ∑' b : ℤ, Real.exp (-(s / 4 * (b : ℝ) ^ 2)) :=
         tsum_mul_left
     _ = theta (s / 3) * theta (s / 4) := by
-        congr 1
+        apply congrArg (theta (s / 3) * ·)
+        unfold theta
         refine tsum_congr fun b => ?_
-        congr 1
+        apply congrArg Real.exp
         ring
 
 /-- **Shell lower bound**: the six norm-1 vectors and the six norm-3

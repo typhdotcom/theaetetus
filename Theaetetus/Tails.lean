@@ -1,4 +1,6 @@
-import Theaetetus.Certification
+module
+
+public import Theaetetus.Certification
 
 /-! # Certified Boltzmann tails
 
@@ -21,6 +23,8 @@ weights are absorbed at half the coupling —
 `xᵐ·e^{−x} ≤ 2ᵐ·m!·e^{−x/2}` — so every energy-moment tail is an
 instance of the plain tail at `μ/2`
 (`QuadraticAction.moment_tail_le`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

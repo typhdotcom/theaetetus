@@ -1,4 +1,6 @@
-import Theaetetus.Certification
+module
+
+public import Theaetetus.Certification
 
 /-! # Certified shell counts
 
@@ -12,6 +14,8 @@ so the sublevel set lands inside the box
 `(2N+1)^r` sectors (`QuadraticAction.energy_sublevel_ncard_le`).
 Every energy shell — a level set of the energy — obeys the same
 bound (`QuadraticAction.energy_shell_ncard_le`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

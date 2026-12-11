@@ -1,5 +1,7 @@
-import Theaetetus.Theta
-import Theaetetus.FieldDefect
+module
+
+public import Theaetetus.Theta
+public import Theaetetus.FieldDefect
 
 /-! # The rank-one defect
 
@@ -16,6 +18,8 @@ Euler product. This file proves the boundary: **the defect vanishes
 on chains** (`defect_eq_zero_of_dvd`). That it is strictly
 negative off them, at every scale, is the sign theorem
 (`defect_neg_of_incomparable`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

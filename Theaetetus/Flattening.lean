@@ -1,4 +1,6 @@
-import Theaetetus.Kernel
+module
+
+public import Theaetetus.Kernel
 
 /-! # The large-scale chamber: saturation flattens the kernel
 
@@ -26,6 +28,8 @@ Writing
 The closure is `64z³ ≤ 9`, comfortable at `z ≤ 1/2`. Everything
 is per-`‖c‖²`: no entrywise perturbation, no dependence on the
 size of the prime set. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

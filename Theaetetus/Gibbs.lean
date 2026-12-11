@@ -1,5 +1,7 @@
-import Theaetetus.Theta
-import Mathlib.Analysis.Calculus.SmoothSeries
+module
+
+public import Theaetetus.Theta
+public import Mathlib.Analysis.Calculus.SmoothSeries
 
 /-! # The Gibbs bridge: termwise derivatives of the primitive
 
@@ -21,6 +23,8 @@ the Faulhuber–Steinerberger monotonicity
 `θ″` as series to estimate, and the higher-rank fluctuation
 inequality `β²Var(E) ≥ β⟨E⟩` is a statement about exactly these
 moments. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

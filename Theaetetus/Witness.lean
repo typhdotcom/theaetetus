@@ -1,5 +1,7 @@
-import Theaetetus.Defect
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import Theaetetus.Defect
+public import Mathlib.Analysis.Complex.ExponentialBounds
 
 /-! # The witness
 
@@ -16,6 +18,8 @@ sandwiched by one explicit mode plus a geometric tail (`theta_ge`,
 `theta_le`), the exponential bounds reduce to ninth-decimal bounds
 on `e`, and the comparison closes by rational arithmetic —
 `(127/73)·(21/19) < 12/5`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

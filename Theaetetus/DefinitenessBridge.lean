@@ -1,7 +1,9 @@
-import Theaetetus.ResolutionMetric
-import Theaetetus.Flattening
-import Theaetetus.SmallScale
-import Descent.Geometry.Definiteness
+module
+
+public import Theaetetus.ResolutionMetric
+public import Theaetetus.Flattening
+public import Theaetetus.SmallScale
+public import Descent.Geometry.Definiteness
 
 /-! # The definiteness bridge: the pairing as a sampled defect matrix
 
@@ -27,6 +29,8 @@ detects divisibility, so a positive sample containing `1` is CND at
 a positive scale exactly when it is a divisibility chain
 (`isCNDOn_pairing_iff_chain_of_one_mem`); `1` together with two
 distinct primes is never CND (`not_isCNDOn_pairing_one_prime_prime`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,5 +1,7 @@
-import Theaetetus.Kernel
-import Theaetetus.LargeScale
+module
+
+public import Theaetetus.Kernel
+public import Theaetetus.LargeScale
 
 /-! # The small-scale chamber: no three primes stay CND
 
@@ -20,6 +22,8 @@ threshold (`pairing_dominates_small`), and the zero-sum weight
 finite prime set with at least three elements). The analytic
 argument and the finite-set combinatorics stay separated: the
 limit does the analysis once, the weight does the algebra once. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

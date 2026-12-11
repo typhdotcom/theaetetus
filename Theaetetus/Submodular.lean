@@ -1,8 +1,10 @@
-import Theaetetus.Defect
-import Theaetetus.Duality
-import Theaetetus.ThetaBounds
-import Theaetetus.Witness
-import Mathlib.Analysis.Real.Pi.Bounds
+module
+
+public import Theaetetus.Defect
+public import Theaetetus.Duality
+public import Theaetetus.ThetaBounds
+public import Theaetetus.Witness
+public import Mathlib.Analysis.Real.Pi.Bounds
 
 /-! # Strict submodularity: the sign at every incomparable pair
 
@@ -50,6 +52,8 @@ because for `ab` large the involution's fixed point `t* = π/(ab)`
 sits far below the geometric branch's threshold: between them the
 aspect ratio `b/a` is arbitrary, and only the exact rate `a` from
 the one-sided flip survives it. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

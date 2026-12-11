@@ -1,5 +1,7 @@
-import Theaetetus.Periods
-import Theaetetus.LatticeAction
+module
+
+public import Theaetetus.Periods
+public import Theaetetus.LatticeAction
 
 /-! # The Intrinsic Harmonic Energy and the Intrinsic Carrier
 
@@ -40,6 +42,8 @@ This file provides:
   the inverse-temperature scaling of the carrier and its β-scaled
   partition function, with the cumulant reading
   (`log_classScaledPartFn_eq_cgf`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

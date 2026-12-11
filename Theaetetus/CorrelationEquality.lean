@@ -1,4 +1,6 @@
-import Theaetetus.Correlation
+module
+
+public import Theaetetus.Correlation
 
 /-! # The equality cases of the correlation inequalities
 
@@ -103,6 +105,8 @@ coprime `a, b > 1`, the two-grid reflection condition is
 impossible. With it, `fieldDefect_div_gcd` reduces an arbitrary
 pair to its coprime base and turns the equivalence into the
 classification of the vanishing locus. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

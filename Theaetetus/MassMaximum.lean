@@ -1,4 +1,6 @@
-import Theaetetus.ReflectionFourier
+module
+
+public import Theaetetus.ReflectionFourier
 
 /-! # The strict maximum of the shifted Gaussian mass
 
@@ -32,6 +34,8 @@ equality it asserts is between two strictly submaximal values. The
 maximum principle alone therefore cannot contradict the criterion.
 That is a statement about the principle used by itself; it leaves
 open what it contributes alongside a second comparison. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

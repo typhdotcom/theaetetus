@@ -1,6 +1,8 @@
-import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-import Mathlib.Data.Set.Card
-import Mathlib.Tactic
+module
+
+public import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
+public import Mathlib.Data.Set.Card
+public import Mathlib.Tactic
 
 /-! # Coset separation of Schiemann's quaternary pair
 
@@ -21,6 +23,8 @@ them, and no integral isometry joins them
 (`schiemann_not_isometric`). The shells are certified by
 diagonal dominance, which confines energy `12` to the box
 `[-3, 3]⁴`, and an exhaustive kernel check of that box. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,4 +1,6 @@
-import Theaetetus.MassMaximum
+module
+
+public import Theaetetus.MassMaximum
 
 /-! # Separation of the parity feature vectors
 
@@ -44,6 +46,8 @@ block, not one sign overall. The converse — that separation holds
 whenever no such splitting exists — is not proved here, and neither
 is the reduction of a split form to its blocks through the
 orthogonal-sum defect theorem. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

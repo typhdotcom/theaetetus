@@ -1,5 +1,7 @@
-import Theaetetus.GramDuality
-import Theaetetus.PartitionTower
+module
+
+public import Theaetetus.GramDuality
+public import Theaetetus.PartitionTower
 
 /-! # The scale asymptotics of a Gram Boltzmann sum
 
@@ -24,6 +26,8 @@ Boltzmann sums compare at small scale by the square root of the
 reciprocal determinant ratio (`tendsto_gramTheta_ratio`), which is
 the ratio of covolumes. -/
 
+@[expose] public section
+
 namespace Theaetetus
 
 open Filter Topology Matrix
@@ -32,7 +36,7 @@ variable {d : ℕ} {M N : Matrix (Fin d) (Fin d) ℝ}
 
 /-! ## The tower of a Gram form -/
 
-private theorem gram_quad_pos (hM : M.PosDef) {k : Fin d → ℤ} (hk : k ≠ 0) :
+theorem gram_quad_pos (hM : M.PosDef) {k : Fin d → ℤ} (hk : k ≠ 0) :
     0 < ∑ i, ∑ j, M i j * (k i : ℝ) * (k j : ℝ) := by
   rw [quadForm_dotProduct]
   have hne : (fun i => ((k i : ℤ) : ℝ)) ≠ 0 := by

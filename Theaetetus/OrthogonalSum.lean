@@ -1,4 +1,6 @@
-import Theaetetus.Correlation
+module
+
+public import Theaetetus.Correlation
 
 /-! # The orthogonal sum: partition functions multiply, defects add
 
@@ -19,6 +21,8 @@ strictness descends to a factor
 (`QuadLatticeAction.rect_strict_descend`) — a strictness
 counterexample descends through every orthogonal
 decomposition. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

@@ -1,6 +1,8 @@
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-import Mathlib.Data.Nat.Cast.Field
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Data.Nat.Cast.Field
 
 /-! # The field defect and the annihilation of affine log weights
 
@@ -25,6 +27,8 @@ sum — the constant by sign count zero, the log-linear part by
 Whatever normalization or modular weight a duality carries, the
 defect does not see it; what survives reflection is
 shape-sensitive information only. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

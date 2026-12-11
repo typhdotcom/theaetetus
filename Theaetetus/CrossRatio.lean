@@ -1,7 +1,9 @@
-import Theaetetus.Tower
-import Theaetetus.Pullback
-import Theaetetus.GraphInstances
-import Theaetetus.Witness
+module
+
+public import Theaetetus.Tower
+public import Theaetetus.Pullback
+public import Theaetetus.GraphInstances
+public import Theaetetus.Witness
 
 /-! # The defect on the tower, and the cross-ratio law
 
@@ -30,6 +32,8 @@ where `K(q)` is the complexity of the residue action on
   scale `1/3` — so the strictness witness
   (`cycle3_towerDefect_neg`) is a corollary of the rank-one
   program, not a re-derivation. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

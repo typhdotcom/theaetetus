@@ -1,4 +1,6 @@
-import Theaetetus.Flattening
+module
+
+public import Theaetetus.Flattening
 
 /-! # The star obstruction: no uniform deficit-PSD threshold
 
@@ -23,6 +25,8 @@ once the saturation errors are below `ε = b²/(4(a+b))`, which the
 geometric tail bound (`theta_le`) supplies beyond an explicit
 threshold. A counterexample kept as a theorem, in the
 `SmallScale` witness style. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

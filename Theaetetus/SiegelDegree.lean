@@ -1,4 +1,6 @@
-import Theaetetus.CosetSeparation
+module
+
+public import Theaetetus.CosetSeparation
 
 /-! # Class pairs are degree-two Siegel data
 
@@ -18,6 +20,8 @@ Schiemann's pair by class pairs is a separation by degree-two
 representation numbers: some binary Gram matrix is represented by
 `schiemannA` and `schiemannB` in non-equinumerous ways
 (`schiemann_siegelSet_ne`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

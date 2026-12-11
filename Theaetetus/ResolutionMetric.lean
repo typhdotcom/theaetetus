@@ -1,8 +1,10 @@
-import Theaetetus.HigherInteraction
-import Theaetetus.OrthogonalSum
-import Theaetetus.Pairing
-import Theaetetus.Classification
-import Descent.Geometry.Kernels
+module
+
+public import Theaetetus.HigherInteraction
+public import Theaetetus.OrthogonalSum
+public import Theaetetus.Pairing
+public import Theaetetus.Classification
+public import Descent.Geometry.Kernels
 
 /-! # The resolution metric
 
@@ -49,6 +51,8 @@ between the two (`pairing_eq_resDist_sub`),
 
 so an incomparable pair sits strictly closer than its full span
 (`resDist_lt_resDist_base`), by exactly that pairing. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

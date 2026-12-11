@@ -1,4 +1,6 @@
-import Theaetetus.Submodular
+module
+
+public import Theaetetus.Submodular
 
 /-! # Residue complexity as a rank function
 
@@ -23,6 +25,8 @@ So `q ↦ K_s(q)` is a polymatroid-like rank function whose
 independence defect is exactly the defect matrix. The remaining
 question — non-Shannon inequalities among higher defects — starts
 from this object. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

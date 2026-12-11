@@ -1,4 +1,6 @@
-import Theaetetus.Submodular
+module
+
+public import Theaetetus.Submodular
 
 /-! # The prime pairing ⟨p, p′⟩
 
@@ -19,6 +21,8 @@ to infinity the pairing **saturates at the complexity of the base**:
 
 Far-apart primes couple at full base strength; the interesting
 structure of the defect matrix is at bounded height. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

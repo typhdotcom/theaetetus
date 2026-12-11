@@ -1,4 +1,6 @@
-import Theaetetus.Gibbs
+module
+
+public import Theaetetus.Gibbs
 
 /-! # The functional equation: the reflection law differentiated
 
@@ -16,6 +18,8 @@ form. This is the port's transport map: monotonicity of
 large-coupling estimate will reach the origin. At the fixed point
 `α = π` the equation pins the anchor `θ′(π) = −θ(π)/(4π)`
 (`thetaDeriv_pi`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

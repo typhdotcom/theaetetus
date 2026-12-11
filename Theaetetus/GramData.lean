@@ -1,4 +1,6 @@
-import Theaetetus.QuadraticAction
+module
+
+public import Theaetetus.QuadraticAction
 
 /-! # Harmonic Gram Data: variational origin of a quadratic action
 
@@ -23,6 +25,8 @@ This file also hosts the generic Gram-level sector algebra: energy
 positivity for nonzero sectors, the interaction bilinear form, and
 polarization. These are pure
 matrix-level facts, independent of any particular graph. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

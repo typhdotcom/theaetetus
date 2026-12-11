@@ -1,4 +1,6 @@
-import Theaetetus.Submodular
+module
+
+public import Theaetetus.Submodular
 
 /-! # Diagonal forms: the sign in every rank
 
@@ -17,6 +19,8 @@ negative at every incomparable pair
 The open frontier of the sign is therefore not rank — it is
 indecomposability: forms with genuine cross terms, where the
 partition function does not factor over the axes. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

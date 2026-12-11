@@ -1,7 +1,9 @@
-import Theaetetus.SiegelDegree
-import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
-import Mathlib.LinearAlgebra.Matrix.BilinearForm
-import Mathlib.LinearAlgebra.Dimension.Constructions
+module
+
+public import Theaetetus.SiegelDegree
+public import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+public import Mathlib.LinearAlgebra.Matrix.BilinearForm
+public import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Frames: the mod-2 classes of an even lattice at energy 4
 
@@ -13,6 +15,8 @@ half difference has even energy, which pins the pairing to
 of the first nonzero coordinate) leaves an orthogonal family of
 anisotropic vectors, linearly independent over `ℚ`, so a class
 holds at most `2n` sectors of energy `4` (`frame_card_le`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

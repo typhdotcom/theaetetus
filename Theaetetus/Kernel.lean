@@ -1,5 +1,7 @@
-import Theaetetus.Pairing
-import Descent.Geometry.Definiteness
+module
+
+public import Theaetetus.Pairing
+public import Descent.Geometry.Definiteness
 
 /-! # The kernel interface: quadratic forms on finite prime sets
 
@@ -19,6 +21,8 @@ On a finite set the kernel is a matrix (`kernelMatrix`), and
 `IsPSDOn.subset`, weights extended by zero across `P ⊆ Q`) are the
 monotonicity behind the chamber structure: enlarging the prime set
 can only shrink the valid-scale set. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

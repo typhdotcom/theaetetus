@@ -1,6 +1,8 @@
-import Mathlib.Tactic
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.LinearAlgebra.Matrix.ToLin
+module
+
+public import Mathlib.Tactic
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Incidence Graphs: the one graph substrate
 
@@ -28,6 +30,8 @@ on it:
   feeds; over `ℝ` it powers spanning. This is where walk structure
   enters the theory — which is why it lives here, on the graph, and
   not on any presentation. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

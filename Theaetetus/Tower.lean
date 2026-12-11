@@ -1,8 +1,10 @@
-import Theaetetus.GraphHomology
-import Theaetetus.CoarseGrain
-import Theaetetus.Periodization
-import Theaetetus.Carrier
-import Mathlib.Algebra.Module.ZMod
+module
+
+public import Theaetetus.GraphHomology
+public import Theaetetus.CoarseGrain
+public import Theaetetus.Periodization
+public import Theaetetus.Carrier
+public import Mathlib.Algebra.Module.ZMod
 
 /-! # Resolution Counting: the Keystone's Counting Shadows
 
@@ -37,6 +39,8 @@ Gibbs distribution of the class action pushes through the reduction
 action (`residueAction`). For `q ∣ q'` the reductions form a tower
 (`h1TowerMap`), each fiber counting `c^{b₁}` classes
 (`card_h1TowerMap_fiber`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 
@@ -693,7 +697,7 @@ section Tower
 variable (q' : ℕ) [NeZero q']
 
 omit [NeZero q] [NeZero q'] in
-private lemma range_qsmul_le (hdvd : q ∣ q') :
+lemma range_qsmul_le (hdvd : q ∣ q') :
     LinearMap.range ((q' : ℤ) •
         (LinearMap.id :
           ((G.E → ℤ) ⧸ LinearMap.range (G.gradLin ℤ)) →ₗ[ℤ]

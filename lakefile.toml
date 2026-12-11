@@ -13,12 +13,12 @@ relaxedAutoImplicit = false
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.34.1"
+rev = "v4.37.0-rc1"
 
 [[require]]
 name = "descent"
 git = "https://git.typh.com/typh/descent.git"
-rev = "4f676a0109d3a89f431eb6632fc5b8586c0713ae"
+rev = "e2fa30fffa745e1bd88616eeeac9ef9110f00feb"
 
 [[lean_lib]]
 name = "Theaetetus"

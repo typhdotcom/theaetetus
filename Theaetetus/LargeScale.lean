@@ -1,4 +1,6 @@
-import Theaetetus.Pairing
+module
+
+public import Theaetetus.Pairing
 
 /-! # The deep-scale limit of the pairing
 
@@ -22,6 +24,8 @@ is also the small-scale law: as `s → 0` each coprime entry equals
 hierarchical separation driving the small-scale chamber
 (`pairing_not_cnd_small`) and the saturation flattening driving
 the large-scale chamber (`pairing_cnd_large`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 

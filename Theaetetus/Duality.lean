@@ -1,4 +1,6 @@
-import Theaetetus.Defect
+module
+
+public import Theaetetus.Defect
 
 /-! # The reflection law: duality as a symmetry of the defect
 
@@ -25,6 +27,8 @@ reflection branch) originally re-derived this cancellation inline
 for their own pair; this module states it once, and both branches
 now consume it through `theta_rect_lt_iff`, the
 inequality-equivalence form. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

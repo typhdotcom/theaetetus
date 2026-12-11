@@ -1,4 +1,6 @@
-import Theaetetus.Submodular
+module
+
+public import Theaetetus.Submodular
 
 /-! # The coarse midpoint inequality, equal legs
 
@@ -19,6 +21,8 @@ This is the coarse precursor to `theta_sq_lt`
 (`Theaetetus.LogConvexity`), which removes the hypothesis
 `2 ≤ a` — an artifact of integer incomparability — and
 strengthens the inequality to strictness for every `1 < a`. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

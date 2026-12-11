@@ -1,4 +1,6 @@
-import Theaetetus.ParitySeparation
+module
+
+public import Theaetetus.ParitySeparation
 
 /-! # The real Gaussian core of separation
 
@@ -44,6 +46,8 @@ one branch serves the whole vector. A coordinate satisfying both
 branches is flexible and adopts whichever branch survives; the pair
 hypothesis rules out only the coexistence of a coordinate forced
 onto one branch with a coordinate forced onto the other. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

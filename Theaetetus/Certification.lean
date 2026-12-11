@@ -1,5 +1,7 @@
-import Theaetetus.QuadraticAction
-import Mathlib.Analysis.Matrix.PosDef
+module
+
+public import Theaetetus.QuadraticAction
+public import Mathlib.Analysis.Matrix.PosDef
 
 /-! # Certified coercivity: the least Gram eigenvalue
 
@@ -42,6 +44,8 @@ either direction (`Matrix.IsHermitian.exists_eigenvalues_lt`,
 two-sided interval bounds on the extremal eigenvalues, obtained
 from finitely many entrywise checks and single form
 evaluations. -/
+
+@[expose] public section
 
 namespace Theaetetus
 

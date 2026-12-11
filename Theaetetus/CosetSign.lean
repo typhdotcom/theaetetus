@@ -1,5 +1,7 @@
-import Theaetetus.CosetDuality
-import Theaetetus.ThetaBounds
+module
+
+public import Theaetetus.CosetDuality
+public import Theaetetus.ThetaBounds
 
 /-! # The classwise defect has no sign
 
@@ -12,6 +14,8 @@ geometric tail: `2e^{−β} ≤ oddMass β ≤ 4e^{−β}` for `β ≥ 1`
 zero-energy sector, so at large scale its defect grows with the
 energy gap instead of decaying: at `s = 1` and resolutions `(2, 3)`
 it is strictly positive (`cosetDefect_odd_pos`). -/
+
+@[expose] public section
 
 namespace Theaetetus
 
