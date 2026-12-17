@@ -22,3 +22,7 @@ rev = "e2fa30fffa745e1bd88616eeeac9ef9110f00feb"
 
 [[lean_lib]]
 name = "Theaetetus"
+
+[[lean_lib]]
+name = "Headlines"
+roots = ["comparator.Challenge", "comparator.Solution"]

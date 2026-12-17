@@ -1,0 +1,141 @@
+{
+  "digest": "d314ce03648a1adebb0e37077b2f0a2b6d576b48059a4af6d9fee07edc4aa8d5",
+  "findings": {
+    "correlation_and_rigidity": {
+      "kind": "theorem",
+      "evidence": {
+        "Theaetetus.QuadLatticeAction.defect_nonpos": "Theaetetus/Correlation.lean",
+        "Theaetetus.gramDefect_eq_zero_iff_twoGridReflection": "Theaetetus/CorrelationEquality.lean",
+        "Theaetetus.gramDefect_neg_of_evenPartSeparating": "Theaetetus/EvenPartSeparation.lean",
+        "Theaetetus.gramDefect_neg_of_finiteCertificate": "Theaetetus/LogMassFourier.lean",
+        "Theaetetus.gramDefect_neg_of_paritySeparating": "Theaetetus/ParitySeparation.lean",
+        "Theaetetus.gramDefect_nonpos": "Theaetetus/Correlation.lean",
+        "Theaetetus.gramMass_eq_gramMass_zero_iff": "Theaetetus/MassMaximum.lean",
+        "Theaetetus.gramMass_mul_eq_inner": "Theaetetus/Correlation.lean",
+        "Theaetetus.gramMass_sq_mul_sq_le": "Theaetetus/Correlation.lean",
+        "Theaetetus.norm_logMassCoeff_sub_clusterPartial_le": "Theaetetus/ClusterCoefficient.lean",
+        "Theaetetus.not_finiteCertificate_of_split": "Theaetetus/LogMassFourier.lean",
+        "Theaetetus.sum_sq_parityVector": "Theaetetus/Correlation.lean",
+        "Theaetetus.twoGridReflection_iff_alias": "Theaetetus/ReflectionFourier.lean"
+      },
+      "uses": ["defect_and_duality"],
+      "direct": [],
+      "page": "docs/correlation-and-rigidity.md"
+    },
+    "coset_and_siegel_separation": {
+      "kind": "theorem",
+      "evidence": {
+        "Headline.coset_and_frame_separation": "comparator/Solution.lean",
+        "Theaetetus.classPairs_ncard_eq_of_isometry": "Theaetetus/CosetSeparation.lean",
+        "Theaetetus.cosetDefect_dual": "Theaetetus/CosetDuality.lean",
+        "Theaetetus.cosetDefect_odd_pos": "Theaetetus/CosetSign.lean",
+        "Theaetetus.d16plus_frame": "Theaetetus/FrameSeparation.lean",
+        "Theaetetus.e8sq_class_card_le": "Theaetetus/FrameSeparation.lean",
+        "Theaetetus.e8sq_d16plus_siegel_ne": "Theaetetus/SiegelTuples.lean",
+        "Theaetetus.e8sq_not_isometric_d16plus": "Theaetetus/FrameSeparation.lean",
+        "Theaetetus.evenQuadsEquivOfSiegel": "Theaetetus/EvenSums.lean",
+        "Theaetetus.frame_card_le": "Theaetetus/FrameSeparation.lean",
+        "Theaetetus.gramMass_dual": "Theaetetus/CosetDuality.lean",
+        "Theaetetus.schiemann_not_isometric": "Theaetetus/CosetSeparation.lean",
+        "Theaetetus.schiemann_siegelSet_ne": "Theaetetus/SiegelDegree.lean"
+      },
+      "uses": ["defect_and_duality"],
+      "direct": [],
+      "page": "docs/coset-and-siegel-separation.md"
+    },
+    "defect_and_duality": {
+      "kind": "theorem",
+      "evidence": {
+        "Theaetetus.IncidenceGraph.crossRatio_law": "Theaetetus/CrossRatio.lean",
+        "Theaetetus.IncidenceGraph.h1ReductionCRT": "Theaetetus/CrossRatio.lean",
+        "Theaetetus.QuadLatticeAction.defect_dual": "Theaetetus/LatticeDuality.lean",
+        "Theaetetus.QuadLatticeAction.orthSum_defect": "Theaetetus/OrthogonalSum.lean",
+        "Theaetetus.defect_eq_zero_iff": "Theaetetus/Submodular.lean",
+        "Theaetetus.defect_neg_of_incomparable": "Theaetetus/Submodular.lean",
+        "Theaetetus.fieldDefect_dual_of_log_reflect": "Theaetetus/FieldDefect.lean",
+        "Theaetetus.gramDefect_dual": "Theaetetus/GramDuality.lean",
+        "Theaetetus.gramTheta_dual": "Theaetetus/GramDuality.lean",
+        "Theaetetus.neg_defect_eq_log_assoc": "Theaetetus/Factorization.lean",
+        "Theaetetus.thetaGraph_towerDefect_neg": "Theaetetus/RankTwo.lean"
+      },
+      "uses": [],
+      "direct": [],
+      "page": "docs/defect-duality-and-curvature.md"
+    },
+    "higher_interaction_and_sublattices": {
+      "kind": "theorem",
+      "evidence": {
+        "Theaetetus.QuadLatticeAction.defectFam_nonpos": "Theaetetus/HigherInteraction.lean",
+        "Theaetetus.defect3_diamond_pos": "Theaetetus/SublatticeDiamond.lean",
+        "Theaetetus.defect3_theta_235_neg": "Theaetetus/HigherInteraction.lean",
+        "Theaetetus.defectFam_logField_eq_telescope": "Theaetetus/HigherInteraction.lean",
+        "Theaetetus.defectFam_theta_neg": "Theaetetus/HigherInteraction.lean",
+        "Theaetetus.fieldDefect_eq_defect": "Theaetetus/HigherInteraction.lean",
+        "Theaetetus.mixedDiff_two_three_five": "Theaetetus/HigherInteraction.lean",
+        "Theaetetus.not_realizable_diamondHom": "Theaetetus/SublatticeDiamond.lean",
+        "Theaetetus.tendsto_defect3_subField": "Theaetetus/SublatticeAsymptotics.lean",
+        "Theaetetus.tendsto_defect_subField": "Theaetetus/SublatticeAsymptotics.lean"
+      },
+      "uses": ["correlation_and_rigidity", "defect_and_duality"],
+      "direct": ["correlation_and_rigidity", "defect_and_duality"],
+      "page": "docs/chambers-and-sublattices.md"
+    },
+    "kernel_chambers_and_metric": {
+      "kind": "theorem",
+      "evidence": {
+        "Headline.kernel_chambers_and_star_obstruction": "comparator/Solution.lean",
+        "Theaetetus.cnd_not_psd": "Theaetetus/StarObstruction.lean",
+        "Theaetetus.deficit_not_psd": "Theaetetus/StarObstruction.lean",
+        "Theaetetus.deficit_psd_implies_cnd": "Theaetetus/StarObstruction.lean",
+        "Theaetetus.isCNDOn_pairing_iff": "Theaetetus/DefinitenessBridge.lean",
+        "Theaetetus.isCNDOn_pairing_iff_chain_of_one_mem": "Theaetetus/DefinitenessBridge.lean",
+        "Theaetetus.pairing_cnd_large": "Theaetetus/Flattening.lean",
+        "Theaetetus.pairing_eq_resDist_sub": "Theaetetus/ResolutionMetric.lean",
+        "Theaetetus.pairing_not_cnd_small": "Theaetetus/SmallScale.lean",
+        "Theaetetus.pairing_pos": "Theaetetus/Pairing.lean",
+        "Theaetetus.resMetricSpace": "Theaetetus/ResolutionMetric.lean",
+        "Theaetetus.tendsto_pairing": "Theaetetus/Pairing.lean"
+      },
+      "uses": ["correlation_and_rigidity", "defect_and_duality"],
+      "direct": ["defect_and_duality"],
+      "page": "docs/chambers-and-sublattices.md"
+    },
+    "log_convexity_and_curvature": {
+      "kind": "theorem",
+      "evidence": {
+        "Headline.theta_log_convex_and_gram_defect": "comparator/Solution.lean",
+        "Theaetetus.QuadLatticeAction.logCurvature_pos_of_ge_pi": "Theaetetus/GramCurvature.lean",
+        "Theaetetus.diagTheta_rect_strict": "Theaetetus/DiagonalCurvature.lean",
+        "Theaetetus.gramCurvature_dual": "Theaetetus/GramCurvature.lean",
+        "Theaetetus.gramMeanEnergy_dual": "Theaetetus/GramCurvature.lean",
+        "Theaetetus.thetaDeriv_pi": "Theaetetus/FunctionalEquation.lean",
+        "Theaetetus.theta_fluctuation_large": "Theaetetus/Fluctuation.lean",
+        "Theaetetus.theta_logDeriv_dual": "Theaetetus/FunctionalEquation.lean",
+        "Theaetetus.theta_logDeriv_strictMonoOn": "Theaetetus/LogConvexity.lean",
+        "Theaetetus.theta_rect_strict": "Theaetetus/LogConvexity.lean",
+        "Theaetetus.theta_sq_lt": "Theaetetus/LogConvexity.lean"
+      },
+      "uses": ["defect_and_duality"],
+      "direct": ["correlation_and_rigidity", "defect_and_duality"],
+      "page": "docs/defect-duality-and-curvature.md"
+    },
+    "partition_tower_and_peeling": {
+      "kind": "theorem",
+      "evidence": {
+        "Headline.spectral_peeling_and_sublattice_index": "comparator/Solution.lean",
+        "Theaetetus.IncidenceGraph.towerDefect_forall_eq_zero_iff": "Theaetetus/Classification.lean",
+        "Theaetetus.PartitionTower.defect_forall_eq_zero_iff": "Theaetetus/PartitionTower.lean",
+        "Theaetetus.PartitionTower.hasSum_peel_layers": "Theaetetus/Peeling.lean",
+        "Theaetetus.PartitionTower.iInter_range_peelEmbed": "Theaetetus/Peeling.lean",
+        "Theaetetus.PartitionTower.tendsto_defect_row_sub_succ": "Theaetetus/PartitionTower.lean",
+        "Theaetetus.PartitionTower.tendsto_peel_Z": "Theaetetus/Peeling.lean",
+        "Theaetetus.QuadraticAction.energy_shell_ncard_le": "Theaetetus/Shells.lean",
+        "Theaetetus.QuadraticAction.partFn_mem_box_Icc": "Theaetetus/Tails.lean",
+        "Theaetetus.posDef_of_dominant": "Theaetetus/Certification.lean"
+      },
+      "uses": ["defect_and_duality"],
+      "direct": ["higher_interaction_and_sublattices"],
+      "page": "docs/peeling-and-certification.md"
+    }
+  }
+}

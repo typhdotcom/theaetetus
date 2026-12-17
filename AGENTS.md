@@ -1,10 +1,9 @@
 # Theaetetus
 
-Read `README.md` first — the object, the theorems, the open
-questions, and the standards. `ROADMAP.md` holds the numbered
-formalization targets and the reconnaissance program.
+Read `README.md` first for the overview, headline results, open frontier,
+and build commands. Topic guides live in `docs/`.
 
-Ground rules, restated for every session:
+Ground rules:
 
 - Zero `sorry`, zero `axiom` declarations; `lake build` green is
   the only definition of done (`nu tasks.nu check`).
@@ -17,6 +16,14 @@ Ground rules, restated for every session:
 - Where a desired statement fails, keep the counterexample as a
   theorem.
 - References are one-way: prose may cite Lean names; Lean never
-  cites prose. No README sections, roadmap targets, rung or
-  Q-numbers in docstrings or comments — state the mathematics and
-  cite theorem names only.
+  cites prose. No README sections, doc paths, or Q-numbers in
+  docstrings or comments — state the mathematics and cite theorem
+  names only.
+
+## Documentation
+
+In the development shell, edit marked findings in `docs/Blueprint.lean`
+and run `math-blueprint --update`. Run `math-docs update` to refresh
+Lean links, comparator configuration, and finding locations. After
+building the library, `math-docs check --built` checks links against Lean
+and `math-verify` checks the headline proofs.

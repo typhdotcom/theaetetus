@@ -11,6 +11,7 @@
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    math.url = "github:typhdotcom/math";
   };
 
   outputs =
