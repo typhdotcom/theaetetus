@@ -68,7 +68,7 @@ theorem log_theta_sq_prod_le {s : ℝ} (hs : 1 ≤ s) {p q : ℕ}
   have hhalf : Real.exp (-s) ≤ 1 / 2 := exp_neg_le_half hs
   have hXexp : Real.exp (-(((p : ℝ) * (q : ℝ)) ^ 2 * s))
       ≤ Real.exp (-s) ^ 16 := by
-    rw [← Real.exp_nat_mul]
+    rw [← Real.exp_natCast_mul]
     apply Real.exp_le_exp.mpr
     push_cast
     linarith
@@ -150,7 +150,7 @@ theorem q5_diag_lower {s : ℝ} (hs : 1 ≤ s) {p : ℕ} (hp : 2 ≤ p) :
     have h1 := Real.log_le_sub_one_of_pos (theta_pos _ h4s)
     have h2 := theta_le _ h4s
     have hexp4 : Real.exp (-(4 * s)) = Real.exp (-s) ^ 4 := by
-      rw [← Real.exp_nat_mul]; congr 1; push_cast; ring
+      rw [← Real.exp_natCast_mul]; congr 1; push_cast; ring
     have hz4 : Real.exp (-s) ^ 4 ≤ 1 / 16 := by
       calc Real.exp (-s) ^ 4 ≤ (1 / 2) ^ 4 :=
             pow_le_pow_left₀ hz0.le hhalf 4
@@ -187,10 +187,10 @@ theorem tail_sq_le {s : ℝ} (hs : 1 ≤ s) {P : Finset ℕ}
     have hpR : (2 : ℝ) ≤ (p : ℝ) := by exact_mod_cast hP p hp
     have hL : Real.exp (-(s * (p : ℝ) ^ 2)) ^ 2
         = Real.exp (2 * -(s * (p : ℝ) ^ 2)) := by
-      rw [← Real.exp_nat_mul]; norm_num
+      rw [← Real.exp_natCast_mul]; norm_num
     have hR : Real.exp (-s) ^ 4 * (Real.exp (-s) ^ 2) ^ p
         = Real.exp ((4 + 2 * (p : ℝ)) * -s) := by
-      rw [← pow_mul, ← pow_add, ← Real.exp_nat_mul]
+      rw [← pow_mul, ← pow_add, ← Real.exp_natCast_mul]
       congr 1
       push_cast
       ring

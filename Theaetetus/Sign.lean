@@ -50,7 +50,7 @@ theorem theta_prod_lt_of_half_le {s : ℝ} (hs : 1 / 2 ≤ s) :
   have hhalf_lt : Real.exp (-(1 / 2)) < 61 / 100 := by
     rw [Real.exp_neg]
     have hsq : Real.exp (1 / 2) ^ 2 = Real.exp 1 := by
-      rw [← Real.exp_nat_mul]; norm_num
+      rw [← Real.exp_natCast_mul]; norm_num
     have hgt : (100 / 61 : ℝ) < Real.exp (1 / 2) := by
       by_contra hle
       push Not at hle
@@ -75,9 +75,9 @@ theorem theta_prod_lt_of_half_le {s : ℝ} (hs : 1 / 2 ≤ s) :
     (pow_le_pow_left₀ hq0.le hqle 9).trans (by norm_num)
   -- exponentials at the four couplings are powers of `q`
   have hexp4 : Real.exp (-(4 * s)) = q ^ 4 := by
-    rw [hq, ← Real.exp_nat_mul]; congr 1; push_cast; ring
+    rw [hq, ← Real.exp_natCast_mul]; congr 1; push_cast; ring
   have hexp9 : Real.exp (-(9 * s)) = q ^ 9 := by
-    rw [hq, ← Real.exp_nat_mul]; congr 1; push_cast; ring
+    rw [hq, ← Real.exp_natCast_mul]; congr 1; push_cast; ring
   -- tail-bound each factor: `qᵏ/(1−qᵏ) ≤ (100/39)·qᵏ` since `1−qᵏ ≥ 39/100`
   have hden4pos : (0 : ℝ) < 1 - q ^ 4 := by linarith
   have hden9pos : (0 : ℝ) < 1 - q ^ 9 := by linarith

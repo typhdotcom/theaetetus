@@ -82,7 +82,7 @@ theorem theta_le_two_mode {α : ℝ} (hα : 0 < α) :
   have hterm : ∀ k : ℕ, Real.exp (-α * (((k + 1 : ℕ) : ℝ) + 1) ^ 2)
       ≤ Real.exp (-(4 * α)) * Real.exp (-(2 * α)) ^ k := by
     intro k
-    rw [← Real.exp_nat_mul, ← Real.exp_add]
+    rw [← Real.exp_natCast_mul, ← Real.exp_add]
     refine Real.exp_le_exp.mpr ?_
     have hk : (0 : ℝ) ≤ (k : ℝ) := Nat.cast_nonneg k
     push_cast

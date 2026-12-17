@@ -137,7 +137,7 @@ theorem theta_sub_one_le_geo {s : ℝ} (hs : 0 < s) {p : ℕ} (hp : 1 ≤ p) :
   have hc1 : Real.exp (-s) < 1 := by
     rw [← Real.exp_zero]; exact Real.exp_lt_exp.mpr (by linarith)
   have hmono : Real.exp (-((p : ℝ) ^ 2 * s)) ≤ Real.exp (-s) ^ p := by
-    rw [← Real.exp_nat_mul]
+    rw [← Real.exp_natCast_mul]
     refine Real.exp_le_exp.mpr ?_
     nlinarith [mul_nonneg (mul_nonneg hp0.le
       (by linarith : (0 : ℝ) ≤ (p : ℝ) - 1)) hs.le]

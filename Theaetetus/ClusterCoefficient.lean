@@ -157,7 +157,7 @@ theorem HasCharSum.mFourierCoeff_eq {a : (Fin d → ℤ) → ℂ}
       intro m
       rw [show (fun z => ‖F m z‖ₑ) = fun _ : UnitAddTorus (Fin d) =>
         ((‖a m‖₊ : ENNReal)) from funext fun z => by
-          simp only [enorm_eq_nnnorm, ENNReal.coe_inj]
+          simp only [eNorm_eq_nnNorm, ENNReal.coe_inj]
           exact NNReal.coe_injective (hnorm m z)]
       simp [hμ]
     rw [tsum_congr hval, ENNReal.tsum_coe_ne_top_iff_summable]

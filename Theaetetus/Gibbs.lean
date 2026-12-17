@@ -57,7 +57,7 @@ theorem summable_pow_mul_exp (m : ℕ) {α : ℝ} (hα : 0 < α) :
       · have h1 : (1 : ℝ) ≤ (n : ℝ) := by exact_mod_cast h
         nlinarith
     have hexp : Real.exp (-α * (n : ℝ) ^ 2) ≤ Real.exp (-α) ^ n := by
-      rw [← Real.exp_nat_mul]
+      rw [← Real.exp_natCast_mul]
       apply Real.exp_le_exp.mpr
       nlinarith [mul_nonneg hα.le (sub_nonneg.mpr hle)]
     exact mul_le_mul_of_nonneg_left hexp (by positivity)

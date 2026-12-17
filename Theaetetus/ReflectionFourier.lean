@@ -626,7 +626,7 @@ theorem crtInvolution_dvd {a b : ℕ} (hodd : ¬ 2 ∣ a) {U : ℤ}
   obtain ⟨v, hv⟩ := h2
   have hev : Even ((a : ℤ) * v) := ⟨1 + (b : ℤ) * w, by linarith⟩
   have hna : ¬ Even ((a : ℤ)) := by
-    rw [Int.even_coe_nat]
+    rw [Int.even_natCast]
     exact fun hE => hodd hE.two_dvd
   obtain ⟨v', hv'⟩ := (Int.even_mul.mp hev).resolve_left hna
   refine ⟨w * k + v' * c, ?_⟩

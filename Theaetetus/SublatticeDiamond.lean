@@ -154,13 +154,13 @@ def evenBoth : AddSubgroup (ℤ × ℤ) where
 
 
 private theorem evenBoth_le_evenFst : evenBoth ≤ evenFst :=
-  SetLike.le_def.mpr fun _ h => (mem_evenBoth.mp h).1
+  IsConcreteLE.le_iff.mpr fun _ h => (mem_evenBoth.mp h).1
 
 private theorem evenBoth_le_evenSnd : evenBoth ≤ evenSnd :=
-  SetLike.le_def.mpr fun _ h => (mem_evenBoth.mp h).2
+  IsConcreteLE.le_iff.mpr fun _ h => (mem_evenBoth.mp h).2
 
 private theorem evenBoth_le_evenSum : evenBoth ≤ evenSum :=
-  SetLike.le_def.mpr fun v h => by
+  IsConcreteLE.le_iff.mpr fun v h => by
     simp only [mem_evenBoth, Int.even_iff] at h
     simp only [mem_evenSum, Int.even_iff]
     omega
@@ -184,9 +184,9 @@ theorem inf_evenSnd_evenSum : evenSnd ⊓ evenSum = evenBoth := by
 theorem sup_evenFst_evenSnd : evenFst ⊔ evenSnd = ⊤ := by
   refine (AddSubgroup.eq_top_iff' _).mpr fun v => ?_
   have h1 : ((0 : ℤ), v.2) ∈ evenFst ⊔ evenSnd :=
-    SetLike.le_def.mp le_sup_left (show Even ((0 : ℤ), v.2).1 from Even.zero)
+    IsConcreteLE.le_iff.mp le_sup_left (show Even ((0 : ℤ), v.2).1 from Even.zero)
   have h2 : (v.1, (0 : ℤ)) ∈ evenFst ⊔ evenSnd :=
-    SetLike.le_def.mp le_sup_right (show Even (v.1, (0 : ℤ)).2 from Even.zero)
+    IsConcreteLE.le_iff.mp le_sup_right (show Even (v.1, (0 : ℤ)).2 from Even.zero)
   have hv : v = ((0 : ℤ), v.2) + (v.1, (0 : ℤ)) :=
     Prod.ext_iff.mpr ⟨by simp, by simp⟩
   rw [hv]
@@ -195,10 +195,10 @@ theorem sup_evenFst_evenSnd : evenFst ⊔ evenSnd = ⊤ := by
 theorem sup_evenFst_evenSum : evenFst ⊔ evenSum = ⊤ := by
   refine (AddSubgroup.eq_top_iff' _).mpr fun v => ?_
   have h1 : ((0 : ℤ), v.2 - v.1) ∈ evenFst ⊔ evenSum :=
-    SetLike.le_def.mp le_sup_left
+    IsConcreteLE.le_iff.mp le_sup_left
       (show Even ((0 : ℤ), v.2 - v.1).1 from Even.zero)
   have h2 : (v.1, v.1) ∈ evenFst ⊔ evenSum :=
-    SetLike.le_def.mp le_sup_right
+    IsConcreteLE.le_iff.mp le_sup_right
       (show Even ((v.1, v.1).1 + (v.1, v.1).2) from ⟨v.1, rfl⟩)
   have hv : v = ((0 : ℤ), v.2 - v.1) + (v.1, v.1) :=
     Prod.ext_iff.mpr ⟨by simp, by simp⟩
@@ -208,10 +208,10 @@ theorem sup_evenFst_evenSum : evenFst ⊔ evenSum = ⊤ := by
 theorem sup_evenSnd_evenSum : evenSnd ⊔ evenSum = ⊤ := by
   refine (AddSubgroup.eq_top_iff' _).mpr fun v => ?_
   have h1 : (v.1 - v.2, (0 : ℤ)) ∈ evenSnd ⊔ evenSum :=
-    SetLike.le_def.mp le_sup_left
+    IsConcreteLE.le_iff.mp le_sup_left
       (show Even (v.1 - v.2, (0 : ℤ)).2 from Even.zero)
   have h2 : (v.2, v.2) ∈ evenSnd ⊔ evenSum :=
-    SetLike.le_def.mp le_sup_right
+    IsConcreteLE.le_iff.mp le_sup_right
       (show Even ((v.2, v.2).1 + (v.2, v.2).2) from ⟨v.2, rfl⟩)
   have hv : v = (v.1 - v.2, (0 : ℤ)) + (v.2, v.2) :=
     Prod.ext_iff.mpr ⟨by simp, by simp⟩

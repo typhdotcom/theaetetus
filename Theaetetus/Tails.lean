@@ -49,7 +49,7 @@ private theorem tail_shift_le_geo {α : ℝ} (hα : 0 < α) (N : ℕ) (t : ℕ) 
     Real.exp (-α * ((N : ℝ) + 1 + t) ^ 2)
       ≤ Real.exp (-α * ((N : ℝ) + 1) ^ 2)
           * Real.exp (-(2 * α * ((N : ℝ) + 1))) ^ t := by
-  rw [← Real.exp_nat_mul, ← Real.exp_add]
+  rw [← Real.exp_natCast_mul, ← Real.exp_add]
   apply Real.exp_le_exp.mpr
   nlinarith [mul_nonneg hα.le (sq_nonneg (t : ℝ)),
     (Nat.cast_nonneg t : (0 : ℝ) ≤ (t : ℝ)),

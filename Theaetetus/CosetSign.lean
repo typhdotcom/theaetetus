@@ -37,7 +37,7 @@ theorem cosetMass_one_one (β : ℝ) :
   refine tsum_congr fun k => ?_
   simp [dotProduct, Matrix.mulVec]
   ring_nf
-  all_goals simp
+  simp
 
 /-- The odd mass folds onto the positive odd integers. -/
 theorem oddMass_eq_two_mul {β : ℝ} (hβ : 0 < β) :
@@ -92,7 +92,7 @@ theorem oddMass_le_four_exp {β : ℝ} (hβ : 1 ≤ β) :
         nlinarith [(Nat.cast_nonneg m : (0 : ℝ) ≤ m)]
     calc Real.exp (-(β * (2 * (n : ℝ) + 1) ^ 2))
         ≤ Real.exp (-β) * r ^ n := by
-          rw [hr, ← Real.exp_nat_mul, ← Real.exp_add]
+          rw [hr, ← Real.exp_natCast_mul, ← Real.exp_add]
           refine Real.exp_le_exp.mpr ?_
           nlinarith [mul_nonneg hβ0.le hnn]
       _ ≤ Real.exp (-β) * (1 / 2 : ℝ) ^ n :=

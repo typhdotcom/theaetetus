@@ -370,8 +370,7 @@ lemma prod_cpow_half : ∀ (r : ℕ) (f : Fin r → ℝ), (∀ i, 0 ≤ f i) →
         Fin.prod_univ_castSucc (f := f),
         prod_cpow_half n (fun i => f (Fin.castSucc i)) (fun i => hf _),
         Complex.ofReal_mul,
-        Complex.mul_cpow_ofReal_nonneg
-          (Finset.prod_nonneg fun i _ => hf _) (hf _)]
+        Complex.ofReal_mul_cpow (Finset.prod_nonneg fun i _ => hf _)]
 
 end QuadraticAction
 

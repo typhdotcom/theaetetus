@@ -27,7 +27,7 @@ namespace Theaetetus
 private lemma exp_third_bounds :
     (1.39 : ℝ) < Real.exp (1 / 3) ∧ Real.exp (1 / 3) < 10 / 7 := by
   have hcube : Real.exp (1 / 3) ^ 3 = Real.exp 1 := by
-    rw [← Real.exp_nat_mul]
+    rw [← Real.exp_natCast_mul]
     norm_num
   have hgt := Real.exp_one_gt_d9
   have hlt := Real.exp_one_lt_d9
@@ -56,7 +56,7 @@ theorem exp_numeric_bounds :
   obtain ⟨hy1, hy2⟩ := exp_third_bounds
   have hpos : (0 : ℝ) < Real.exp (1 / 3) := Real.exp_pos _
   have hcube : Real.exp (1 / 3) ^ 3 = Real.exp 1 := by
-    rw [← Real.exp_nat_mul]
+    rw [← Real.exp_natCast_mul]
     norm_num
   have hgt := Real.exp_one_gt_d9
   refine ⟨?_, ?_, ?_⟩
@@ -65,7 +65,7 @@ theorem exp_numeric_bounds :
       _ < (Real.exp (1 / 3))⁻¹ := by
           exact inv_strictAnti₀ hpos hy2
   · have h4 : Real.exp (-(4 / 3)) = (Real.exp (1 / 3) ^ 4)⁻¹ := by
-      rw [← Real.exp_nat_mul, ← Real.exp_neg]
+      rw [← Real.exp_natCast_mul, ← Real.exp_neg]
       norm_num
     rw [h4]
     have hy4 : (100 / 27 : ℝ) < Real.exp (1 / 3) ^ 4 := by
@@ -78,7 +78,7 @@ theorem exp_numeric_bounds :
           exact inv_strictAnti₀ (by norm_num) hy4
       _ = 27 / 100 := by norm_num
   · have h3 : Real.exp (-3) = (Real.exp 1 ^ 3)⁻¹ := by
-      rw [← Real.exp_nat_mul, ← Real.exp_neg]
+      rw [← Real.exp_natCast_mul, ← Real.exp_neg]
       norm_num
     rw [h3]
     have he_pos : (0 : ℝ) < Real.exp 1 := Real.exp_pos 1

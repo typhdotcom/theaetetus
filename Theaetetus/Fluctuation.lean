@@ -138,7 +138,7 @@ private theorem sq_shift_le_geo {α : ℝ} (hα : 0 < α) (k : ℕ) :
       nlinarith
   have hexp : Real.exp (-α * ((k : ℝ) + 1) ^ 2)
       ≤ Real.exp (-α) * (Real.exp (-α) ^ 3) ^ k := by
-    rw [← Real.exp_nat_mul, ← Real.exp_nat_mul, ← Real.exp_add]
+    rw [← Real.exp_natCast_mul, ← Real.exp_natCast_mul, ← Real.exp_add]
     apply Real.exp_le_exp.mpr
     push_cast
     nlinarith [mul_le_mul_of_nonneg_left hkk hα.le]
@@ -192,7 +192,7 @@ private theorem exp_neg_le_of_three_le {α : ℝ} (hα : 3 ≤ α) :
     Real.exp_le_exp.mpr (by linarith)
   have h2 : Real.exp (-3 : ℝ) ≤ 1 / 20 := by
     rw [Real.exp_neg, show (3 : ℝ) = ((3 : ℕ) : ℝ) * 1 by norm_num,
-      Real.exp_nat_mul, inv_eq_one_div]
+      Real.exp_natCast_mul, inv_eq_one_div]
     exact one_div_le_one_div_of_le (by norm_num) exp_cube_gt.le
   linarith
 
