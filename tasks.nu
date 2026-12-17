@@ -5,15 +5,22 @@ def main [] {
     print "usage: nu tasks.nu <task>"
     print ""
     print "tasks:"
-    print "  check    evaluate the flake, then build the Lean library"
+    print "  axioms   audit headline axioms under --trust=0"
+    print "  check    evaluate the flake, build the Lean library, and audit axioms"
     print "  recon    run reconnaissance self-tests and committed sweeps"
     print "  fmt      rewrite the tree with the flake's formatters"
 }
 
-# Evaluate the flake, then build the Lean library
+# Audit headline axioms against comparator/config.json under --trust=0
+def "main axioms" [] {
+    math-docs axioms
+}
+
+# Evaluate the flake, build the Lean library, and audit axioms
 def "main check" [] {
     nix flake check
     lake build
+    main axioms
 }
 
 # Run reconnaissance self-tests and committed sweeps (evidence, not proof)
