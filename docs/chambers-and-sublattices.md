@@ -1,5 +1,7 @@
 # Kernel Chambers, Resolution Metric, and Sublattice Interaction
 
+This guide covers the rank-one prime pairing CND chambers and star obstruction (`Q4`), the `Descent`-bridged resolution metric `resMetricSpace`, coprime telescoping on distributive divisibility carriers, and irreducible order-three interaction on non-distributive sublattice lattices (`Q6`) via the Gaussian `M₃` diamond and distributivity-index limit.
+
 ## Prime Pairing Chambers and the Star Obstruction (Q4)
 
 <!-- finding:kernel_chambers_and_metric -->

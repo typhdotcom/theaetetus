@@ -1,5 +1,7 @@
 # Reconnaissance (Numerical Evidence)
 
+This guide summarizes the numerical sweeps, Arb-certified rigidity campaigns, log-mass Fourier certificate tests, and exact Fincke–Pohst / Sage genus surveys under `recon/` covering higher-rank curvature (`Q5`), CND/PSD phase crossings (`Q4`), two-grid rigidity, and theta-equal lattice separation (`Q3`).
+
 > **Scope warning:** Everything in this document and under `recon/` is **numerical evidence, falsification testing, or unformalized computation — never Lean proof**. `lake build` and `math-verify` remain the sole proof bar for formal mathematics. Except for the Arb-certified two-grid rigidity campaign (`recon/rigidity.py`) and exact integer lattice enumerations (`recon/q3*.py`), cutoffs are documented heuristics rather than applications of `Theaetetus.Certification` / `Theaetetus.Tails`.
 
 ## Conventions and Running

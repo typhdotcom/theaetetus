@@ -1,5 +1,7 @@
 # Defect, Duality, and Thermodynamic Curvature
 
+This guide covers the four-term logarithmic cross-ratio law on graph cohomology and positive-definite lattices, weight-zero Poisson reflection onto dual lattices, orthogonal-sum additivity, global rank-one log-convexity (Faulhuber–Steinerberger), diagonal higher-rank extensions, and thermodynamic curvature duality (`Q5`).
+
 ## Cross-Ratio Law and Poisson Reflection
 
 <!-- finding:defect_and_duality -->
