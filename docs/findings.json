@@ -1,9 +1,10 @@
 {
-  "digest": "d314ce03648a1adebb0e37077b2f0a2b6d576b48059a4af6d9fee07edc4aa8d5",
+  "digest": "41d3854596d2862a9ed17c59430080be37c3d9731c34d82d8ccae454e9255217",
   "findings": {
     "correlation_and_rigidity": {
       "kind": "theorem",
       "evidence": {
+        "Headline.curvature_duality_and_two_grid_rigidity": "comparator/Solution.lean",
         "Theaetetus.QuadLatticeAction.defect_nonpos": "Theaetetus/Correlation.lean",
         "Theaetetus.gramDefect_eq_zero_iff_twoGridReflection": "Theaetetus/CorrelationEquality.lean",
         "Theaetetus.gramDefect_neg_of_evenPartSeparating": "Theaetetus/EvenPartSeparation.lean",
@@ -19,7 +20,7 @@
         "Theaetetus.twoGridReflection_iff_alias": "Theaetetus/ReflectionFourier.lean"
       },
       "uses": ["defect_and_duality"],
-      "direct": [],
+      "direct": ["log_convexity_and_curvature"],
       "page": "docs/correlation-and-rigidity.md"
     },
     "coset_and_siegel_separation": {
@@ -65,6 +66,7 @@
     "higher_interaction_and_sublattices": {
       "kind": "theorem",
       "evidence": {
+        "Headline.higher_interaction_diamond_and_coset_sign": "comparator/Solution.lean",
         "Theaetetus.QuadLatticeAction.defectFam_nonpos": "Theaetetus/HigherInteraction.lean",
         "Theaetetus.defect3_diamond_pos": "Theaetetus/SublatticeDiamond.lean",
         "Theaetetus.defect3_theta_235_neg": "Theaetetus/HigherInteraction.lean",
@@ -77,7 +79,11 @@
         "Theaetetus.tendsto_defect_subField": "Theaetetus/SublatticeAsymptotics.lean"
       },
       "uses": ["correlation_and_rigidity", "defect_and_duality"],
-      "direct": ["correlation_and_rigidity", "defect_and_duality"],
+      "direct": [
+        "correlation_and_rigidity",
+        "coset_and_siegel_separation",
+        "defect_and_duality"
+      ],
       "page": "docs/chambers-and-sublattices.md"
     },
     "kernel_chambers_and_metric": {

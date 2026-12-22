@@ -1,6 +1,8 @@
 import comparator.Solution
 
 #print axioms Headline.theta_log_convex_and_gram_defect
+#print axioms Headline.curvature_duality_and_two_grid_rigidity
 #print axioms Headline.kernel_chambers_and_star_obstruction
 #print axioms Headline.spectral_peeling_and_sublattice_index
+#print axioms Headline.higher_interaction_diamond_and_coset_sign
 #print axioms Headline.coset_and_frame_separation

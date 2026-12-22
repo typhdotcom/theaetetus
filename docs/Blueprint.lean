@@ -32,11 +32,11 @@ fluctuation inequality `α·Var(E) > ⟨E⟩` (`α ≥ π`) give global strict m
 of `α·θ′(α)/θ(α)` and the Faulhuber–Steinerberger strict rectangle inequality
 `θ(a²t)·θ(b²t) < θ(t)·θ((ab)²t)` for all `a, b > 1`. Positive diagonal forms
 inherit strict log-convexity in every rank, and in general rank thermodynamic
-curvature reflects as `H_L″(u) = H_{L*}″(2 log π − u)`, reducing Q5 to
-`β ≥ π` on `(L, L*)`.
+curvature reflects as `H_L″(u) = H_{L*}″(2 log π − u)`, reducing strict
+log-convexity to `β ≥ π` on `(L, L*)`.
 :::
 
-:::theorem "correlation_and_rigidity" (lean := "Theaetetus.gramMass_mul_eq_inner, Theaetetus.sum_sq_parityVector, Theaetetus.gramMass_sq_mul_sq_le, Theaetetus.gramDefect_nonpos, Theaetetus.QuadLatticeAction.defect_nonpos, Theaetetus.gramDefect_eq_zero_iff_twoGridReflection, Theaetetus.twoGridReflection_iff_alias, Theaetetus.gramMass_eq_gramMass_zero_iff, Theaetetus.gramDefect_neg_of_paritySeparating, Theaetetus.gramDefect_neg_of_evenPartSeparating, Theaetetus.gramDefect_neg_of_finiteCertificate, Theaetetus.not_finiteCertificate_of_split, Theaetetus.norm_logMassCoeff_sub_clusterPartial_le") (uses := "defect_and_duality")
+:::theorem "correlation_and_rigidity" (lean := "Theaetetus.gramMass_mul_eq_inner, Theaetetus.sum_sq_parityVector, Theaetetus.gramMass_sq_mul_sq_le, Theaetetus.gramDefect_nonpos, Theaetetus.QuadLatticeAction.defect_nonpos, Theaetetus.gramDefect_eq_zero_iff_twoGridReflection, Theaetetus.twoGridReflection_iff_alias, Theaetetus.gramMass_eq_gramMass_zero_iff, Theaetetus.gramDefect_neg_of_paritySeparating, Theaetetus.gramDefect_neg_of_evenPartSeparating, Theaetetus.gramDefect_neg_of_finiteCertificate, Theaetetus.not_finiteCertificate_of_split, Theaetetus.norm_logMassCoeff_sub_clusterPartial_le, Headline.curvature_duality_and_two_grid_rigidity") (uses := "defect_and_duality")
 The parity feature vector ports the Regev–Stephens-Davidowitz correlation
 inequality into `D_L(q, q′) ≤ 0` for every positive-definite lattice action.
 Equality at a coprime pair is equivalent to two-grid parity reflection
@@ -65,7 +65,7 @@ resolutions with a metric space `resMetricSpace` whose base-span difference
 recovers the prime pairing.
 :::
 
-:::theorem "higher_interaction_and_sublattices" (lean := "Theaetetus.fieldDefect_eq_defect, Theaetetus.defectFam_logField_eq_telescope, Theaetetus.defectFam_theta_neg, Theaetetus.QuadLatticeAction.defectFam_nonpos, Theaetetus.mixedDiff_two_three_five, Theaetetus.defect3_theta_235_neg, Theaetetus.defect3_diamond_pos, Theaetetus.not_realizable_diamondHom, Theaetetus.tendsto_defect_subField, Theaetetus.tendsto_defect3_subField") (uses := "defect_and_duality, correlation_and_rigidity")
+:::theorem "higher_interaction_and_sublattices" (lean := "Theaetetus.fieldDefect_eq_defect, Theaetetus.defectFam_logField_eq_telescope, Theaetetus.defectFam_theta_neg, Theaetetus.QuadLatticeAction.defectFam_nonpos, Theaetetus.mixedDiff_two_three_five, Theaetetus.defect3_theta_235_neg, Theaetetus.defect3_diamond_pos, Theaetetus.not_realizable_diamondHom, Theaetetus.tendsto_defect_subField, Theaetetus.tendsto_defect3_subField, Headline.higher_interaction_diamond_and_coset_sign") (uses := "defect_and_duality, correlation_and_rigidity")
 Over the distributive divisibility carrier, `Descent`'s corrected higher-order
 defect telescopes into pairwise defects on coprime families (explaining the raw
 `(2, 3, 5)` sign change while keeping `D₃ < 0`). On the non-distributive lattice

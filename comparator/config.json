@@ -5,8 +5,10 @@
   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
   "theorem_names": [
     "Headline.theta_log_convex_and_gram_defect",
+    "Headline.curvature_duality_and_two_grid_rigidity",
     "Headline.kernel_chambers_and_star_obstruction",
     "Headline.spectral_peeling_and_sublattice_index",
+    "Headline.higher_interaction_diamond_and_coset_sign",
     "Headline.coset_and_frame_separation"
   ]
 }

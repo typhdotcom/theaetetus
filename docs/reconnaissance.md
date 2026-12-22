@@ -1,6 +1,6 @@
 # Reconnaissance (Numerical Evidence)
 
-This guide summarizes the numerical sweeps, Arb-certified rigidity campaigns, log-mass Fourier certificate tests, and exact Fincke–Pohst / Sage genus surveys under `recon/` covering higher-rank curvature (`Q5`), CND/PSD phase crossings (`Q4`), two-grid rigidity, and theta-equal lattice separation (`Q3`).
+This guide summarizes the numerical sweeps, Arb-certified rigidity campaigns, log-mass Fourier certificate tests, and exact Fincke–Pohst / Sage genus surveys under `recon/` covering higher-rank thermodynamic curvature, CND/PSD phase crossings, two-grid rigidity, and theta-equal lattice separation.
 
 > **Scope warning:** Everything in this document and under `recon/` is **numerical evidence, falsification testing, or unformalized computation — never Lean proof**. `lake build` and `math-verify` remain the sole proof bar for formal mathematics. Except for the Arb-certified two-grid rigidity campaign (`recon/rigidity.py`) and exact integer lattice enumerations (`recon/q3*.py`), cutoffs are documented heuristics rather than applications of `Theaetetus.Certification` / `Theaetetus.Tails`.
 
@@ -11,7 +11,7 @@ All scripts use PEP 723 inline metadata (`mpmath==1.4.1`, `python-flint==0.9.0`)
 ```nu
 nu tasks.nu recon                                  # full self-test + committed sweeps
 uv run recon/harness.py selftest                   # Lean-backed rank-1 + Poisson anchors
-uv run recon/q4.py all                             # Q4 CND/PSD sweeps and star-rate check
+uv run recon/q4.py all                             # CND/PSD sweeps and star-rate check
 uv run recon/rigidity.py record --write            # Arb-certified two-grid rigidity sweep
 uv run recon/logfourier.py structure               # exact rank <= 3 decomposability audit
 uv run recon/logfourier.py sweep --write           # ~16 min Fourier certificate gate
@@ -22,18 +22,18 @@ sage -python recon/q3genus.py --rank 4 --max-det 2000 --write
 Conventions enforced by `recon/harness.py selftest` (anchored against `thetaDeriv_pi`, `theta_logDeriv_dual`, `hasDerivAt_thetaDeriv`, and `gramTheta_dual`):
 
 - Every Gram matrix is scaled to `det M = 1` before profiling (so the self-dual center sits at `β = π`, `u = log β = log π`).
-- Reported Q5 statistic is the scale-free ratio `r(u) = β Var(E) / ⟨E⟩` (strict Q5 is `r(u) > 1` everywhere). By `gramCurvature_pos_of_ge_pi`, sweeping `u ≥ log π` on both `L` and `L*` covers the entire line. At rank 2 every det-1 form is integrally isodual (`JᵀMJ = M⁻¹`), so genuinely distinct dual pairs first appear at rank 3.
-- Reported Q4 statistics (`recon/q4.py`) are the largest zero-sum eigenvalue of `pairing` (CND iff `≤ 0`) and the smallest ordinary eigenvalue of `deficit` (PSD iff `≥ 0`), anchored against `pairing_pos`, `pairing_lt_base`, `pairing_cnd_large`, and `quadFormOn_pairing_eq`.
+- Reported curvature statistic is the scale-free ratio `r(u) = β Var(E) / ⟨E⟩` (strict log-convexity is `r(u) > 1` everywhere). By `gramCurvature_pos_of_ge_pi`, sweeping `u ≥ log π` on both `L` and `L*` covers the entire line. At rank 2 every det-1 form is integrally isodual (`JᵀMJ = M⁻¹`), so genuinely distinct dual pairs first appear at rank 3.
+- Reported kernel statistics (`recon/q4.py`) are the largest zero-sum eigenvalue of `pairing` (CND iff `≤ 0`) and the smallest ordinary eigenvalue of `deficit` (PSD iff `≥ 0`), anchored against `pairing_pos`, `pairing_lt_base`, `pairing_cnd_large`, and `quadFormOn_pairing_eq`.
 
-## Higher-Rank Q5 Sweeps (`recon/harness.py`)
+## Higher-Rank Curvature Sweeps (`recon/harness.py`)
 
 Committed data: `hexagonal.json`, `square2.json`, `family_unit_circle_arc.json`, `family_shear_half.json`, `finescan_shear_half_y0.05.json`, `family_rank3_baselines.json`, `family_cubic_to_fcc.json`, `family_fcc_squash.json`, `finescan_fcc_squash_y0.07.json`, `finescan_fcc_squash_y0.10.json`.
 
 - **Rank 2 baselines and unit-circle arc.** `H″ > 0` at every sampled point (50 dps, 401 points `u − log π ∈ [0, 4]`): hexagonal min `r = 3.1438` (`λ₁λ₁* = 1.1547`), square `ℤ²` min `r = 2.8946` (matching rank one identically), both attained at `u = log π`. Along the arc `τ = e^{iφ}`, min `r` decreases monotonically `3.1438 → 2.8946`.
-- **Rank 2 shear ray `τ = 1/2 + iy`.** Toward degeneracy (`y → 0`), min `r` collapses toward `1` with no sign change: `2.4345` (`y = 0.18`), `1.4151` (`0.12`), `1.0377` (`0.08`), `1.000279` (`0.05`, fine-scanned at step `0.0005`). This indicates asymptotic sharpness (no uniform positive margin exists for Q5).
+- **Rank 2 shear ray `τ = 1/2 + iy`.** Toward degeneracy (`y → 0`), min `r` collapses toward `1` with no sign change: `2.4345` (`y = 0.18`), `1.4151` (`0.12`), `1.0377` (`0.08`), `1.000279` (`0.05`, fine-scanned at step `0.0005`). This indicates asymptotic sharpness (no uniform positive margin exists for higher-rank log-convexity).
 - **Rank 3 baselines and FCC squash.** Cubic `ℤ³` reproduces `2.894634`; FCC/BCC achieves the largest sampled margin `3.2972` (`λ₁λ₁* = 1.2247`). Under `diag(1, 1, y)` squashing of FCC, `min(r − 1)` falls from `2.5e-1` (`y = 0.35`) to `2.3e-13` (`y = 0.07`, resolved above the `1e-22` energy-stability tolerance) while the minimum **leaves the duality center** (`u − log π ≈ 0.80` on `L`, asymmetric against `L*`). No sampled point violates `H″ > 0`.
 
-## Q4 Phase Geometry and Star Rate (`recon/q4.py`)
+## Prime-Pairing Phase Geometry and Star Rate (`recon/q4.py`)
 
 Committed data: `q4_sweep_{3,5,7,10,15}primes.json`, `q4_witness.json`, `q4_star_rate.json`.
 
@@ -66,7 +66,7 @@ Committed data: `log_fourier.json` (**uncertified**: 30-digit mpmath trapezoidal
 - Across 52 sampled rows in ranks 1–3, paired with an exact rational search for orthogonal rank-1 summands (`structure`), all 32 rows on indecomposable forms resolve nonzero at every frequency in `{e_i} ∪ {e_i + e_j : i < j}`, while all 20 rows on decomposable forms have an unresolved frequency at the exact chart-predicted location.
 - Along `hexagonal` at small coupling (`α / α* = 1/4`), `ℓ_{(1,1)} ≈ -ℓ_{(1,0)} · ℓ_{(0,1)}` (`-2.49133e-13` vs `-2.4913e-13`), motivating the second-order cluster expansion formalized in `Theaetetus.ClusterCoefficient`.
 
-## Q3 Coset, Root, and Genus Surveys (`recon/q3*.py`)
+## Coset, Root, and Genus Surveys (`recon/q3*.py`)
 
 Committed data: `q3_e8e8_d16plus_q{2,3}_n*.json`, `q3_field_e8e8_d16plus.json`, `q3_as1_as2_q*.json`, `q3_root_configurations.json`, `q3_odd_e8e8_d16plus_q3_n8.json`, `q3_survey_conway_sloane.json`, `q3_genus_*.json`.
 

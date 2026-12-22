@@ -4,6 +4,7 @@ description = "The arithmetic of coupled resolutions: the defect of a positive-d
 keywords = ["math", "number-theory", "lattices", "theta-functions"]
 homepage = "https://github.com/typhdotcom/theaetetus"
 license = "Apache-2.0"
+licenseFiles = ["LICENSE"]
 defaultTargets = ["Theaetetus"]
 
 [leanOptions]
@@ -17,8 +18,8 @@ rev = "v4.37.0-rc1"
 
 [[require]]
 name = "descent"
-git = "https://git.typh.com/typh/descent.git"
-rev = "e2fa30fffa745e1bd88616eeeac9ef9110f00feb"
+git = "https://github.com/typhdotcom/descent"
+rev = "a1c086ea4f8886ae5cbe77c537f5dc104aba1fa0"
 
 [[lean_lib]]
 name = "Theaetetus"

@@ -1,5 +1,7 @@
 # Partition Towers, Spectral Peeling, and Certification
 
+This guide covers the abstract `PartitionTower` interface behind zero-defect classification, the fixed-scale defect recovery formula, exhaustive recursive spectral peeling of every energy level and multiplicity from recovered partition samples, and the coercivity, geometric tail, and shell-count certification chain for explicit Gram matrices.
+
 <!-- finding:partition_tower_and_peeling -->
 
 On any abstract `PartitionTower`, the defect matrix vanishes identically iff
@@ -42,7 +44,7 @@ and shell counts.
 
   ([`PartitionTower.hasSum_peel_layers`](../Theaetetus/Peeling.lean#L585-L588 "lean:Theaetetus.PartitionTower.hasSum_peel_layers"), `PartitionTower.tsum_peel_layers`).
 
-The partition-tower classification, recovery formula, and spectral peeling exhaustion (together with the sublattice boundary laws) are independently verified via [`Headline.spectral_peeling_and_sublattice_index`](../comparator/Solution.lean#L129-L147 "lean:Headline.spectral_peeling_and_sublattice_index").
+The partition-tower classification, recovery formula, and spectral peeling exhaustion (together with the sublattice boundary laws) are independently verified via [`Headline.spectral_peeling_and_sublattice_index`](../comparator/Solution.lean#L205-L223 "lean:Headline.spectral_peeling_and_sublattice_index").
 
 ## Certified Coercivity, Tails, and Shell Counts
 
@@ -52,6 +54,6 @@ For explicit Gram calculations ([`Theaetetus/Certification.lean`](../Theaetetus/
 - **Boltzmann and moment tails.** Product weights factorize (`QuadraticAction.tsum_finPi_prod`), scalar tails are geometrically dominated (`theta_tail_le`), box truncation errors are enclosed explicitly (`QuadraticAction.tail_le`, [`QuadraticAction.partFn_mem_box_Icc`](../Theaetetus/Tails.lean#L373-L383 "lean:Theaetetus.QuadraticAction.partFn_mem_box_Icc")), and polynomial energy moments are bounded at half coupling (`QuadraticAction.moment_tail_le`).
 - **Shell counts.** Coercivity confines energy sublevels `E(k) ≤ R` to finite boxes `|k_i| ≤ N` with at most `(2N + 1)^r` points (`QuadraticAction.abs_le_of_energy_le`, `QuadraticAction.energy_sublevel_ncard_le`, [`QuadraticAction.energy_shell_ncard_le`](../Theaetetus/Shells.lean#L92-L96 "lean:Theaetetus.QuadraticAction.energy_shell_ncard_le")).
 
-### Open Frontier: Q2
+### Open Frontier: Sparse Spectral Rigidity
 
-Because the fixed-scale recovery formula plus spectral peeling determine `Z(β)` for all `β ≥ 1` (hence the full theta series, whose kernel is exact theta-equivalence), both the all-scale defect field and a single fixed-`s` defect matrix are settled at the scalar level. What remains open under **Q2** is **sparse rigidity**: whether a single infinite prime row of a fixed-`s` defect matrix already determines the spectrum, and what minimal finite entry sets suffice inside a fixed-rank normalized model class.
+Because the fixed-scale recovery formula plus spectral peeling determine `Z(β)` for all `β ≥ 1` (hence the full theta series, whose kernel is exact theta-equivalence), both the all-scale defect field and a single fixed-`s` defect matrix are settled at the scalar level. What remains open is **sparse rigidity**: whether a single infinite prime row of a fixed-`s` defect matrix already determines the spectrum, and what minimal finite entry sets suffice inside a fixed-rank normalized model class.

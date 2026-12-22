@@ -48,11 +48,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797726782,
-        "narHash": "sha256-wEnxaj4ClLUkUIZUYGXEcF1mYe5KR33P65DSuws7MBQ=",
+        "lastModified": 1797727737,
+        "narHash": "sha256-9MaMOp9vnlMVI8Ogs1LJUH1KJfyyVsao5FAgFy4egis=",
         "owner": "typhdotcom",
         "repo": "math",
-        "rev": "06aa92306765a80957713479c83d3ad1a6ff6910",
+        "rev": "cdf9140b926259a09662abf44f53806a70895f9e",
         "type": "github"
       },
       "original": {

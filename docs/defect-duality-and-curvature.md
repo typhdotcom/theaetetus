@@ -1,6 +1,6 @@
 # Defect, Duality, and Thermodynamic Curvature
 
-This guide covers the four-term logarithmic cross-ratio law on graph cohomology and positive-definite lattices, weight-zero Poisson reflection onto dual lattices, orthogonal-sum additivity, global rank-one log-convexity (Faulhuber–Steinerberger), diagonal higher-rank extensions, and thermodynamic curvature duality (`Q5`).
+This guide covers the four-term logarithmic cross-ratio law on graph cohomology and positive-definite lattices, weight-zero Poisson reflection onto dual lattices, orthogonal-sum additivity, global rank-one log-convexity (Faulhuber–Steinerberger), diagonal higher-rank extensions, and thermodynamic curvature duality.
 
 ## Cross-Ratio Law and Poisson Reflection
 
@@ -36,7 +36,7 @@ D_{L,s}(q, q′) := [log Z_L(q²s) + log Z_L(q′²s)] − [log Z_L(gcd(q, q′)
 
 - **Orthogonal sums and rank-two witness.** Orthogonal sums multiply partition functions and add defects (`QuadLatticeAction.orthSum_scaledPartFn`, [`QuadLatticeAction.orthSum_defect`](../Theaetetus/OrthogonalSum.lean#L272-L275 "lean:Theaetetus.QuadLatticeAction.orthSum_defect")), so vanishing descends to every summand (`QuadLatticeAction.orthSum_defect_eq_zero_iff`). On the theta graph, the harmonic Gram is the hexagonal form `(a² − ab + b²)/3` and [`thetaGraph_towerDefect_neg`](../Theaetetus/RankTwo.lean#L282 "lean:Theaetetus.thetaGraph_towerDefect_neg") establishes `D(2, 3) < 0` even though its Epstein zeta has an Euler product.
 
-## Refined Log-Convexity and Higher-Rank Curvature (Q5)
+## Refined Log-Convexity and Higher-Rank Curvature
 
 <!-- finding:log_convexity_and_curvature -->
 
@@ -45,8 +45,8 @@ fluctuation inequality `α·Var(E) > ⟨E⟩` (`α ≥ π`) give global strict m
 of `α·θ′(α)/θ(α)` and the Faulhuber–Steinerberger strict rectangle inequality
 `θ(a²t)·θ(b²t) < θ(t)·θ((ab)²t)` for all `a, b > 1`. Positive diagonal forms
 inherit strict log-convexity in every rank, and in general rank thermodynamic
-curvature reflects as `H_L″(u) = H_{L*}″(2 log π − u)`, reducing Q5 to
-`β ≥ π` on `(L, L*)`.
+curvature reflects as `H_L″(u) = H_{L*}″(2 log π − u)`, reducing strict
+log-convexity to `β ≥ π` on `(L, L*)`.
 
 <!-- /finding -->
 
@@ -54,10 +54,10 @@ Write `H_L(u) := log Z_L(eᵘ)`. Then `H_L′(u) = −β⟨E⟩_β` and `H_L″(
 
 - **Rank one closed (Faulhuber–Steinerberger).** `hasDerivAt_theta` and `hasDerivAt_thetaDeriv` establish the Gibbs moments; [`theta_logDeriv_dual`](../Theaetetus/FunctionalEquation.lean#L44-L48 "lean:Theaetetus.theta_logDeriv_dual") and [`thetaDeriv_pi`](../Theaetetus/FunctionalEquation.lean#L111-L112 "lean:Theaetetus.thetaDeriv_pi") differentiate the Jacobi functional equation; [`theta_fluctuation_large`](../Theaetetus/Fluctuation.lean#L207-L209 "lean:Theaetetus.theta_fluctuation_large") proves `α Var(E) > ⟨E⟩` for `α ≥ π`; reflection extends this to global strict monotonicity ([`theta_logDeriv_strictMonoOn`](../Theaetetus/LogConvexity.lean#L53-L55 "lean:Theaetetus.theta_logDeriv_strictMonoOn")), yielding the strict rectangle and midpoint inequalities [`theta_rect_strict`](../Theaetetus/LogConvexity.lean#L113-L116 "lean:Theaetetus.theta_rect_strict") and [`theta_sq_lt`](../Theaetetus/LogConvexity.lean#L191-L192 "lean:Theaetetus.theta_sq_lt") for all `a, b > 1`.
 - **Diagonal forms, every rank.** Positive diagonal forms inherit strict log-convexity axis by axis ([`diagTheta_rect_strict`](../Theaetetus/DiagonalCurvature.lean#L38-L41 "lean:Theaetetus.diagTheta_rect_strict"), `diagTheta_sq_lt`, `diagDefect_neg_of_incomparable`), and strict rectangle inequalities descend past orthogonal sums (`QuadLatticeAction.rect_strict_descend`).
-- **Higher-rank curvature duality.** Termwise differentiation (`hasDerivAt_log_gramTheta`, `hasDerivAt_gramMeanEnergy`) and Poisson summation yield [`gramMeanEnergy_dual`](../Theaetetus/GramCurvature.lean#L248-L250 "lean:Theaetetus.gramMeanEnergy_dual") and [`gramCurvature_dual`](../Theaetetus/GramCurvature.lean#L279-L280 "lean:Theaetetus.gramCurvature_dual") (`H_L″(u) = H_{L*}″(2 log π − u)`), reducing strict Q5 for `L` to checking `β ≥ π` on both `L` and `L*` (`gramCurvature_pos_of_ge_pi`, [`QuadLatticeAction.logCurvature_pos_of_ge_pi`](../Theaetetus/GramCurvature.lean#L381-L384 "lean:Theaetetus.QuadLatticeAction.logCurvature_pos_of_ge_pi")).
+- **Higher-rank curvature duality.** Termwise differentiation (`hasDerivAt_log_gramTheta`, `hasDerivAt_gramMeanEnergy`) and Poisson summation yield [`gramMeanEnergy_dual`](../Theaetetus/GramCurvature.lean#L248-L250 "lean:Theaetetus.gramMeanEnergy_dual") and [`gramCurvature_dual`](../Theaetetus/GramCurvature.lean#L279-L280 "lean:Theaetetus.gramCurvature_dual") (`H_L″(u) = H_{L*}″(2 log π − u)`), reducing strict log-convexity for `L` to checking `β ≥ π` on both `L` and `L*` (`gramCurvature_pos_of_ge_pi`, [`QuadLatticeAction.logCurvature_pos_of_ge_pi`](../Theaetetus/GramCurvature.lean#L381-L384 "lean:Theaetetus.QuadLatticeAction.logCurvature_pos_of_ge_pi")).
 
-The strict rectangle law, rank-one divisibility detection, and all-rank Gram duality and nonpositivity are independently verified via [`Headline.theta_log_convex_and_gram_defect`](../comparator/Solution.lean#L74-L88 "lean:Headline.theta_log_convex_and_gram_defect").
+The strict rectangle law, rank-one divisibility detection, and all-rank Gram duality and nonpositivity are independently verified via [`Headline.theta_log_convex_and_gram_defect`](../comparator/Solution.lean#L123-L137 "lean:Headline.theta_log_convex_and_gram_defect"), while diagonal higher-rank strict log-convexity and all-rank curvature duality are independently verified via [`Headline.curvature_duality_and_two_grid_rigidity`](../comparator/Solution.lean#L148-L164 "lean:Headline.curvature_duality_and_two_grid_rigidity").
 
-### Open Frontier: Q5
+### Open Frontier: Higher-Rank Log-Convexity
 
-Whether `u ↦ log Z_L(eᵘ)` is strictly convex (`β² Var_β(E) > β⟨E⟩_β`) for every positive-definite lattice `L` of positive rank remains open beyond rank one and diagonal forms. Strict Q5 would imply the full Q1 equality classification (`D_L(q, q′) < 0` off chains) for arbitrary real ratios. Numerical half-profile sweeps on rank-2 and rank-3 families find no counterexample while showing the margin `r − 1` collapsing toward zero along degenerate boundaries and drifting off the duality center once `L ≠ L*`; see [reconnaissance.md](reconnaissance.md).
+Whether `u ↦ log Z_L(eᵘ)` is strictly convex (`β² Var_β(E) > β⟨E⟩_β`) for every positive-definite lattice `L` of positive rank remains open beyond rank one and diagonal forms. Strict higher-rank log-convexity would imply the full equality classification (`D_L(q, q′) < 0` off divisibility chains) for arbitrary real ratios. Numerical half-profile sweeps on rank-2 and rank-3 families find no counterexample while showing the margin `r − 1` collapsing toward zero along degenerate boundaries and drifting off the duality center once `L ≠ L*`; see [reconnaissance.md](reconnaissance.md).

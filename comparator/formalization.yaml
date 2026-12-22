@@ -1,32 +1,23 @@
 version: "v0.3"
 project:
-  name: "theaetetus"
-  title: "The arithmetic of coupled resolutions"
-  url: "https://github.com/typhdotcom/theaetetus"
-  license: "Apache-2.0"
-  authors: []
+  name: theaetetus
+  authors: [typh]
+  license: Apache-2.0
 sources:
-  - kind: "original"
-    title: "Theaetetus Lean 4 development"
-    location: "https://github.com/typhdotcom/theaetetus"
+  - title: Defect, Duality, and Thermodynamic Curvature
+    id: docs/defect-duality-and-curvature.md
+  - title: Positive Correlation and Two-Grid Rigidity
+    id: docs/correlation-and-rigidity.md
+  - title: Partition Towers, Spectral Peeling, and Certification
+    id: docs/peeling-and-certification.md
+  - title: Kernel Chambers, Resolution Metric, and Sublattice Interaction
+    id: docs/chambers-and-sublattices.md
+  - title: Coset Duality and Siegel-Degree Separation
+    id: docs/coset-and-siegel-separation.md
 status:
-  level: "verified"
-  comparator: true
-  sorry_free: true
-  custom_axioms: false
+  scope: The solutions to comparator/Challenge.lean relative to Descent and Mathlib
+  axioms: [propext, Classical.choice, Quot.sound]
 automation:
-  challenge_file: "comparator/Challenge.lean"
-  solution_file: "comparator/Solution.lean"
-  challenge_module: "comparator.Challenge"
-  solution_module: "comparator.Solution"
-  headlines:
-    - name: "Headline.theta_log_convex_and_gram_defect"
-      summary: "Strict refined log-convexity of theta, higher-rank Poisson duality of the Gram defect, all-rank nonpositivity, and rank-one divisibility detection."
-    - name: "Headline.kernel_chambers_and_star_obstruction"
-      summary: "Dimension-free large-scale CND, small-scale CND failure for any three primes, and the star obstruction separating CND from deficit-PSD at every s >= 1."
-    - name: "Headline.spectral_peeling_and_sublattice_index"
-      summary: "Abstract partition-tower zero-defect classification, recovery formula, and full spectral peeling exhaustion, plus the sublattice distributivity-index law."
-    - name: "Headline.coset_and_frame_separation"
-      summary: "Integral non-isometry and Siegel representation-number separation for Schiemann's quaternary pair (degree 2) and E8 + E8 vs D16+ (degree 17)."
+  description: AI-assisted formalization and documentation
 review:
-  checked_by: "comparator + nanoda"
+  status: self-assessed

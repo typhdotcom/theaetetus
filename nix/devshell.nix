@@ -26,6 +26,7 @@
           pkgs.nushell
           pkgs.pari
           pkgs.sage
+          pkgs.uv
         ];
 
         shellHook = ''

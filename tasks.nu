@@ -19,7 +19,7 @@ def "main axioms" [] {
 # Evaluate the flake, build the Lean library, and audit axioms
 def "main check" [] {
     nix flake check
-    lake build
+    lake build Theaetetus comparator.Solution --wfail
     main axioms
 }
 
